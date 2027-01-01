@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#111014"
+    >
+
+    <meta
+        name="description"
+        content="A little universe of love, made by Nada for Sam."
+    >
+
+    <title>for sam, with all my love ♡</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- ==================================================
+         BIRTHDAYFORHIM
+         A DIGITAL SKETCHBOOK FOR SAM
+
+         Made with love by Nada.
+
+         The seven chapters:
+         01. The Envelope
+         02. The Birthday Letter
+         03. The Love Box
+         04. Our Soundtrack
+         05. The Memory Jar
+         06. A Voice Note
+         07. The Closing Page
+    ================================================== -->
+
+
+    <!-- ==================================================
+         GLOBAL ATMOSPHERE
+    ================================================== -->
+
+    <div class="sketchbook-atmosphere" aria-hidden="true">
+
+        <div class="paper-grain"></div>
+
+        <div class="ambient-glow ambient-glow--rose"></div>
+        <div class="ambient-glow ambient-glow--lavender"></div>
+
+        <div id="global-stars" class="stars-layer"></div>
+
+        <div id="global-fireflies" class="fireflies-layer"></div>
+
+        <div id="global-particles" class="particles-layer"></div>
+
+    </div>
+
+
+    <!-- ==================================================
+         GLOBAL AUDIO
+    ================================================== -->
+
+    <div class="global-audio-controls">
+
+        <button
+            id="mute-toggle"
+            class="audio-toggle"
+            type="button"
+            aria-label="Mute all audio"
+            aria-pressed="false"
+            title="Mute or unmute"
+        >
+            <span class="audio-toggle-icon" aria-hidden="true">♪</span>
+            <span class="audio-toggle-label">sound on</span>
+        </button>
+
+    </div>
+
+    <audio
+        id="background-audio"
+        src="./assets/audio/background.mpeg"
+        preload="none"
+        loop
+    ></audio>
+
+    <audio
+        id="season-audio"
+        src="./assets/audio/season.mp3"
+        preload="none"
+        loop
+    ></audio>
+
+    <audio
+        id="moon-audio"
+        src="./assets/audio/moon.mp3"
+        preload="none"
+        loop
+    ></audio>
+
+    <audio
+        id="bloom-audio"
+        src="./assets/audio/bloom.mp3"
+        preload="none"
+        loop
+    ></audio>
+
+    <audio
+        id="voice-audio"
+        src="./assets/audio/voice.mp3"
+        preload="metadata"
+    ></audio>
+
+
+    <!-- ==================================================
+         SKETCHBOOK
+    ================================================== -->
+
+    <main
+        id="sketchbook"
+        class="sketchbook"
+        aria-label="A birthday sketchbook for Sam"
+    >
+
+
+        <!-- ==============================================
+             PAGE 01
+             THE TYPOGRAPHIC ENVELOPE
+        ============================================== -->
+
+        <section
+            id="page-envelope"
+            class="book-page page-envelope is-active"
+            data-page="0"
+            aria-labelledby="envelope-title"
+        >
+
+            <div class="page-inner envelope-layout">
+
+                <div class="page-ornaments" aria-hidden="true">
+                    <span class="ornament ornament-star">✧</span>
+                    <span class="ornament ornament-moon">☾</span>
+                    <span class="ornament ornament-sparkle">⋆</span>
+                </div>
+
+                <header class="page-heading envelope-heading">
+
+                    <p class="eyebrow">
+                        a little something, just for you
+                    </p>
+
+                    <h1 id="envelope-title" class="sr-only">
+                        A letter for Sam
+                    </h1>
+
+                    <p class="handwritten-caption">
+                        to my favorite person in the universe
+                    </p>
+
+                </header>
+
+
+                <!-- TYPOGRAPHIC ENVELOPE -->
+
+                <div
+                    id="envelope-scene"
+                    class="envelope-scene"
+                >
+
+                    <div
+                        id="envelope-art"
+                        class="ascii-art ascii-envelope"
+                        role="img"
+                        aria-label="An envelope made entirely from repetitions of the words i love you"
+                    ></div>
+
+                    <div
+                        id="envelope-particles"
+                        class="local-particles"
+                        aria-hidden="true"
+                    ></div>
+
+                    <button
+                        id="open-envelope"
+                        class="romantic-button envelope-open-button"
+                        type="button"
+                        aria-controls="sakura-reveal"
+                        aria-expanded="false"
+                    >
+                        open the letter ♡
+                    </button>
+
+                </div>
+
+
+                <!-- SAKURA REVEAL -->
+
+                <div
+                    id="sakura-reveal"
+                    class="sakura-scene"
+                    hidden
+                >
+
+                    <div
+                        id="love-swirl-back"
+                        class="typography-swirl swirl-back"
+                        aria-hidden="true"
+                    ></div>
+
+                    <div
+                        id="sakura-art"
+                        class="ascii-art ascii-sakura"
+                        role="img"
+                        aria-label="A blooming sakura bouquet surrounded by love written in many languages"
+                    ></div>
+
+                    <div
+                        id="love-swirl-front"
+                        class="typography-swirl swirl-front"
+                        aria-hidden="true"
+                    ></div>
+
+                    <div
+                        id="sakura-particles"
+                        class="local-particles"
+                        aria-hidden="true"
+                    ></div>
+
+                    <div
+                        class="tiny-lantern sakura-lantern"
+                        aria-hidden="true"
+                    >
+                        <span class="lantern-light"></span>
+                    </div>
+
+                    <p class="sakura-caption">
+                        sweet read the letter.
+                    </p>
+
+                    <button
+                        id="enter-letter"
+                        class="romantic-button"
+                        type="button"
+                        data-next="1"
+                    >
+                        turn the page
+                        <span aria-hidden="true">♡</span>
+                    </button>
+
+                </div>
+
+                <footer class="page-footnote">
+                    <span>chapter i</span>
+                    <span>sealed with love</span>
+                </footer>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             PAGE 02
+             THE BIRTHDAY LETTER
+        ============================================== -->
+
+        <section
+            id="page-letter"
+            class="book-page page-letter"
+            data-page="1"
+            aria-labelledby="letter-title"
+            hidden
+        >
+
+            <div class="page-inner letter-layout">
+
+                <header class="chapter-heading">
+
+                    <p class="chapter-number">
+                        chapter ii
+                    </p>
+
+                    <h2 id="letter-title">
+                        to sam,
+                    </h2>
+
+                    <p class="chapter-subtitle">
+                        words i wish i could fold into your hands
+                    </p>
+
+                </header>
+
+
+                <article class="birthday-letter">
+
+                    <div
+                        class="letter-decoration letter-flower"
+                        aria-hidden="true"
+                    >
+                        ✿
+                    </div>
+
+                    <!--
+                        EDIT YOUR PERSONAL LETTER HERE.
+
+                        Each paragraph can be changed
+                        without affecting the animations.
+                    -->
+
+                    <div
+                        id="birthday-letter-content"
+                        class="letter-content"
+                    >
+
+                        <p>
+                            happy birthday, sayang.
+                        </p>
+
+                        <p>
+                            i don't think you realize how much
+                            happiness you bring into my little
+                            world, even on the most ordinary days.
+                        </p>
+
+                        <p>
+                            thank you ffor being such an incredible person.
+                            your kindness, strenght, and positivity inspire me
+                            i'm so grateful to have you in my life!
+                        </p>
+
+                        <p>
+                           i'm proud of you and i can't wait for you to achive
+                           everything you pray for, remamber i'll always support you 
+                           no matter what.. one day you'll make yourself proud, 
+                           you deserve every kindness and love.
+                        </p>
+
+                        <p>
+                            i made this little universe because
+                            i wanted you to have something
+                            you could open whenever you needed
+                            a reminder that someone is
+                            thinking of you.
+                        </p>
+
+                        <p>
+                            thank you for being you.
+                            i love you, always.
+                        </p>
+
+                        <p class="letter-signature">
+                            yours,<br>
+                            nada ♡
+                        </p>
+
+                    </div>
+
+                    <div
+                        class="letter-lantern tiny-lantern"
+                        aria-hidden="true"
+                    >
+                        <span class="lantern-light"></span>
+                    </div>
+
+                    <pre
+                        class="letter-animal ascii-small"
+                        aria-hidden="true"
+                    >
+ (\_/)
+ ( . .)
+ / >♡
+                    </pre>
+
+                </article>
+
+
+                <!-- REQUIRED MINI-GAME -->
+
+                <section
+                    id="letter-game"
+                    class="letter-mini-game"
+                    aria-labelledby="game-title"
+                >
+
+                    <div class="game-heading">
+
+                        <p class="handwritten-caption">
+                            p.s. one tiny thing before you go...
+                        </p>
+
+                        <h3 id="game-title">
+                            collect the little pieces of my heart
+                        </h3>
+
+                        <p id="game-instructions">
+                            find all five hidden hearts to
+                            unlock the next chapter.
+                        </p>
+
+                    </div>
+
+                    <div
+                        id="heart-game-area"
+                        class="heart-game-area"
+                        role="group"
+                        aria-label="Find five hidden hearts"
+                    ></div>
+
+                    <p
+                        id="game-progress"
+                        class="game-progress"
+                        role="status"
+                        aria-live="polite"
+                    >
+                        0 / 5 hearts found
+                    </p>
+
+                    <p
+                        id="game-complete-message"
+                        class="game-complete-message"
+                        role="status"
+                        hidden
+                    >
+                        you found every little piece.
+                        they were always yours. ♡
+                    </p>
+
+                </section>
+
+
+                <nav
+                    class="page-navigation"
+                    aria-label="Birthday letter navigation"
+                >
+
+                    <button
+                        class="page-back"
+                        type="button"
+                        data-prev="0"
+                    >
+                        previous page
+                    </button>
+
+                    <button
+                        id="letter-next"
+                        class="page-next is-locked"
+                        type="button"
+                        data-next="2"
+                        disabled
+                        aria-describedby="game-instructions"
+                    >
+                        <span class="lock-icon" aria-hidden="true">♧</span>
+                        <span class="next-label">
+                            locked until you find all five
+                        </span>
+                    </button>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             PAGE 03
+             THE LOVE BOX
+        ============================================== -->
+
+        <section
+            id="page-love-box"
+            class="book-page page-love-box"
+            data-page="2"
+            aria-labelledby="love-box-title"
+            hidden
+        >
+
+            <div class="page-inner love-box-layout">
+
+                <header class="chapter-heading">
+
+                    <p class="chapter-number">
+                        chapter iii
+                    </p>
+
+                    <h2 id="love-box-title">
+                        the things my heart keeps
+                    </h2>
+
+                    <p class="chapter-subtitle">
+                        three little worlds, hidden inside one heart
+                    </p>
+
+                </header>
+
+
+                <!-- MAIN TYPOGRAPHIC HEART BOX -->
+
+                <div
+                    id="love-box-scene"
+                    class="love-box-scene"
+                >
+
+                    <button
+                        id="open-love-box"
+                        class="ascii-art-button"
+                        type="button"
+                        aria-label="Open the heart-shaped gift box made of the words you heal me"
+                        aria-controls="love-compartments"
+                        aria-expanded="false"
+                    >
+
+                        <span
+                            id="love-box-art"
+                            class="ascii-art ascii-love-box"
+                            aria-hidden="true"
+                        ></span>
+
+                        <span class="box-instruction">
+                            touch the heart to open it
+                        </span>
+
+                    </button>
+
+                    <div
+                        id="box-particles"
+                        class="local-particles"
+                        aria-hidden="true"
+                    ></div>
+
+                </div>
+
+
+                <!-- THREE HEART COMPARTMENTS -->
+
+                <div
+                    id="love-compartments"
+                    class="love-compartments"
+                    hidden
+                >
+
+                    <div class="compartment-map">
+
+                        <button
+                            id="compartment-season"
+                            class="compartment-heart compartment-top-left"
+                            type="button"
+                            data-compartment="season"
+                            aria-controls="season-panel"
+                            aria-expanded="false"
+                        >
+                            <span aria-hidden="true">♡</span>
+                            <span class="compartment-label">
+                                my confession
+                            </span>
+                        </button>
+
+                        <button
+                            id="compartment-moon"
+                            class="compartment-heart compartment-top-right"
+                            type="button"
+                            data-compartment="moon"
+                            aria-controls="moon-panel"
+                            aria-expanded="false"
+                        >
+                            <span aria-hidden="true">♡</span>
+                            <span class="compartment-label">
+                                ???
+                            </span>
+                        </button>
+
+                        <button
+                            id="compartment-bloom"
+                            class="compartment-heart compartment-bottom"
+                            type="button"
+                            data-compartment="bloom"
+                            aria-controls="bloom-panel"
+                            aria-expanded="false"
+                        >
+                            <span aria-hidden="true">♡</span>
+                            <span class="compartment-label">
+                                hihi
+                            </span>
+                        </button>
+
+                    </div>
+
+
+                    <!-- COMPARTMENT 01: SEASONS -->
+
+                    <section
+                        id="season-panel"
+                        class="compartment-panel season-panel"
+                        aria-labelledby="season-title"
+                        hidden
+                    >
+
+                        <h3 id="season-title">
+                            i love u 
+                        </h3>
+
+                        <p class="compartment-caption">
+                            i love you is simply not enough 
+                            when every part of my soul dances 
+                            at the mention of your name so 
+                            i don't just love you..
+                            i love you more.
+                        </p>
+
+                        <div
+                            id="season-art"
+                            class="ascii-art ascii-season"
+                            role="img"
+                            aria-label="Sam and Nada sitting beneath a tree made from their names"
+                        ></div>
+
+                        <div
+                            id="season-particles"
+                            class="local-particles"
+                            aria-hidden="true"
+                        ></div>
+
+                    </section>
+
+
+                    <!-- COMPARTMENT 02: MOON -->
+
+                    <section
+                        id="moon-panel"
+                        class="compartment-panel moon-panel"
+                        aria-labelledby="moon-title"
+                        hidden
+                    >
+
+                        <h3 id="moon-title">
+                            if only..
+                        </h3>
+
+                        <p
+                            id="moon-typewriter"
+                            class="moon-question"
+                            data-text="if i was then moon, would you still looking for the stars?"
+                            aria-label="if i was then moon, would you still looking for the stars?"
+                        ></p>
+
+                        <div
+                            id="moon-art"
+                            class="ascii-art ascii-moon"
+                            role="img"
+                            aria-label="An animated starry sky with a small bunny and fox"
+                        ></div>
+
+                        <div
+                            id="starfall-particles"
+                            class="local-particles"
+                            aria-hidden="true"
+                        ></div>
+
+                    </section>
+
+
+                    <!-- COMPARTMENT 03: BLOOM -->
+
+                    <section
+                        id="bloom-panel"
+                        class="compartment-panel bloom-panel"
+                        aria-labelledby="bloom-title"
+                        hidden
+                    >
+
+                        <h3 id="bloom-title">
+                            Thank you
+                        </h3>
+
+                        <p class="compartment-caption">
+                            for all the days that you made me feel loved 
+                            and appreciated, i am out of words to tell 
+                            how grateful i am to have you
+                        </p>
+
+                        <div
+                            id="bloom-art"
+                            class="ascii-art ascii-bloom"
+                            role="img"
+                            aria-label="Flowers made from the word love blooming into a birthday cake"
+                        ></div>
+
+                        <div
+                            id="birthday-cake-art"
+                            class="ascii-art ascii-cake"
+                            role="img"
+                            aria-label="A birthday cake made from typography"
+                            hidden
+                        ></div>
+
+                        <p
+                            id="bloom-final-message"
+                            class="bloom-final-message"
+                            hidden
+                        >
+                            happy birthday, half of me.
+                        </p>
+
+                        <div
+                            id="bloom-particles"
+                            class="local-particles"
+                            aria-hidden="true"
+                        ></div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- COMPARTMENT COMPLETION -->
+
+                <p
+                    id="compartment-progress"
+                    class="compartment-progress"
+                    role="status"
+                    aria-live="polite"
+                >
+                    0 / 3 little worlds discovered
+                </p>
+
+
+                <nav
+                    class="page-navigation"
+                    aria-label="Love box navigation"
+                >
+
+                    <button
+                        class="page-back"
+                        type="button"
+                        data-prev="1"
+                    >
+                        previous page
+                    </button>
+
+                    <button
+                        id="love-box-next"
+                        class="page-next is-locked"
+                        type="button"
+                        data-next="3"
+                        disabled
+                    >
+                        discover all three hearts first
+                    </button>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             PAGE 04
+             OUR SOUNDTRACK
+        ============================================== -->
+
+        <section
+            id="page-soundtrack"
+            class="book-page page-soundtrack"
+            data-page="3"
+            aria-labelledby="soundtrack-title"
+            hidden
+        >
+
+            <div class="page-inner soundtrack-layout">
+
+                <header class="chapter-heading">
+
+                    <p class="chapter-number">
+                        chapter iv
+                    </p>
+
+                    <h2 id="soundtrack-title">
+                        if our love had a soundtrack
+                    </h2>
+
+                    <p class="chapter-subtitle">
+                        little pieces of us, hidden in songs
+                    </p>
+
+                </header>
+
+
+                <div class="music-journal">
+
+                    <div class="music-journal-intro">
+
+                        <span
+                            class="music-doodle"
+                            aria-hidden="true"
+                        >
+                            ♫
+                        </span>
+
+                        <p>
+                            some songs make me think of you
+                            before the first verse even ends.
+                        </p>
+
+                    </div>
+
+
+                    <!-- SPOTIFY PLAYLIST -->
+
+                    <section
+                        class="spotify-section"
+                        aria-labelledby="spotify-title"
+                    >
+
+                        <h3 id="spotify-title">
+                            our little playlist
+                        </h3>
+
+                        <div
+                            id="spotify-embed-container"
+                            class="spotify-embed-container"
+                        >
+                            <!--
+                                Spotify iframe will be added here
+                                after you provide your playlist ID.
+                            -->
+                            <p class="spotify-placeholder">
+                                our playlist belongs here ♡
+                            </p>
+                        </div>
+
+                        <a
+                            id="spotify-playlist-link"
+                            class="spotify-link"
+                            href="https://open.spotify.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            open spotify
+                        </a>
+
+                    </section>
+
+
+                    <!-- EDITABLE SONG CARDS -->
+
+                    <section
+                        class="songs-section"
+                        aria-labelledby="songs-title"
+                    >
+
+                        <h3 id="songs-title">
+                            songs that sound like us
+                        </h3>
+
+                        <div
+                            id="song-list"
+                            class="song-list"
+                        >
+                            <!--
+                                Song cards are generated
+                                from data/gifts.js.
+                            -->
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <nav
+                    class="page-navigation"
+                    aria-label="Soundtrack navigation"
+                >
+
+                    <button
+                        class="page-back"
+                        type="button"
+                        data-prev="2"
+                    >
+                        previous page
+                    </button>
+
+                    <button
+                        class="page-next"
+                        type="button"
+                        data-next="4"
+                    >
+                        next little memory ♡
+                    </button>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             PAGE 05
+             THE MEMORY JAR
+        ============================================== -->
+
+        <section
+            id="page-memory-jar"
+            class="book-page page-memory-jar"
+            data-page="4"
+            aria-labelledby="jar-title"
+            hidden
+        >
+        
+
+            <div class="page-inner jar-layout">
+
+                <header class="chapter-heading">
+
+                    <p class="chapter-number">
+                        chapter v
+                    </p>
+
+                    <h2 id="jar-title">
+                        little things i love about you
+                    </h2>
+
+                    <p class="chapter-subtitle">
+                        twenty-five tiny reminders,
+                        just in case you ever forget
+                    </p>
+
+                </header>
+
+
+                <!-- INTERACTIVE JAR -->
+
+                <div class="memory-jar-scene">
+
+                    
+                    <button
+                        id="shake-jar"
+                        class="jar-button"
+                        type="button"
+                        aria-label="Shake the memory jar and discover a note"
+                        aria-controls="jar-note-display"
+                    >
+                    <img
+                        src="./assets/images/memory-jar.png"
+                         alt="Memory jar"
+                        class="memory-jar-image"
+>
+
+                        <span
+                            id="jar-art"
+                            class="ascii-art ascii-jar"
+                            aria-hidden="true"
+                        ></span>
+
+                        <span
+                            id="jar-notes-inside"
+                            class="jar-notes-inside"
+                            aria-hidden="true"
+                        ></span>
+
+                    </button>
+
+                    <p class="jar-instruction">
+                        give the jar a little shake ♡
+                    </p>
+
+                    <p
+                        id="jar-counter"
+                        class="jar-counter"
+                        role="status"
+                        aria-live="polite"
+                    >
+                        0 / 25 memories collected
+                    </p>
+
+                </div>
+
+
+                <!-- EMERGING NOTE -->
+
+                <div
+                    id="jar-note-display"
+                    class="jar-note-display"
+                    hidden
+                >
+
+                    <div
+                        id="unfolded-note"
+                        class="unfolded-note"
+                    >
+
+                        <span class="note-number"></span>
+
+                        <p
+                            id="jar-note-text"
+                            class="jar-note-text"
+                        ></p>
+
+                        <button
+                            id="close-jar-note"
+                            class="note-close-button"
+                            type="button"
+                        >
+                            fold this memory away ♡
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <p
+                    id="jar-complete-message"
+                    class="jar-complete-message"
+                    role="status"
+                    hidden
+                >
+                    twenty-five little reminders,
+                    and still not enough words.
+                </p>
+
+
+                <nav
+                    class="page-navigation"
+                    aria-label="Memory jar navigation"
+                >
+
+                    <button
+                        class="page-back"
+                        type="button"
+                        data-prev="3"
+                    >
+                        previous page
+                    </button>
+
+                    <button
+                        class="page-next"
+                        type="button"
+                        data-next="5"
+                    >
+                        something i want you to hear ♡
+                    </button>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             PAGE 06
+             A VOICE NOTE FOR YOU
+        ============================================== -->
+
+        <section
+            id="page-voice"
+            class="book-page page-voice"
+            data-page="5"
+            aria-labelledby="voice-title"
+            hidden
+        >
+
+            <div class="page-inner voice-layout">
+
+                <header class="chapter-heading">
+
+                    <p class="chapter-number">
+                        chapter vi
+                    </p>
+
+                    <h2 id="voice-title">
+                        close your eyes for a second
+                    </h2>
+
+                    <p class="chapter-subtitle">
+                        there's something i want to tell you
+                    </p>
+
+                </header>
+
+
+                <div class="voice-note-card">
+
+                    <p class="voice-note-caption">
+                        from nada, with all her heart
+                    </p>
+
+                    <div
+                        id="voice-ascii-art"
+                        class="ascii-art ascii-voice"
+                        aria-hidden="true"
+                    ></div>
+
+
+                    <!-- AUDIO VISUALIZATION -->
+
+                    <div
+                        id="voice-waveform"
+                        class="voice-waveform"
+                        aria-hidden="true"
+                    ></div>
+
+
+                    <!-- PLAYER CONTROLS -->
+
+                    <div class="voice-player">
+
+                        <button
+                            id="voice-play-toggle"
+                            class="voice-play-button"
+                            type="button"
+                            aria-label="Play voice recording"
+                            aria-pressed="false"
+                        >
+                            <span
+                                id="voice-play-icon"
+                                aria-hidden="true"
+                            >
+                                ▶
+                            </span>
+                        </button>
+
+                        <div class="voice-progress-area">
+
+                            <label
+                                for="voice-progress"
+                                class="sr-only"
+                            >
+                                Voice recording position
+                            </label>
+
+                            <input
+                                id="voice-progress"
+                                class="voice-progress"
+                                type="range"
+                                min="0"
+                                max="100"
+                                value="0"
+                                step="0.1"
+                            >
+
+                            <div class="voice-time-display">
+
+                                <span id="voice-current-time">
+                                    0:00
+                                </span>
+
+                                <span id="voice-duration">
+                                    0:00
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <p class="voice-footnote">
+                        press play whenever you're ready ♡
+                    </p>
+
+                </div>
+
+
+                <nav
+                    class="page-navigation"
+                    aria-label="Voice note navigation"
+                >
+
+                    <button
+                        class="page-back"
+                        type="button"
+                        data-prev="4"
+                    >
+                        previous page
+                    </button>
+
+                    <button
+                        class="page-next"
+                        type="button"
+                        data-next="6"
+                    >
+                        one last page ♡
+                    </button>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================================
+             PAGE 07
+             THE CLOSING PAGE
+        ============================================== -->
+
+        <section
+            id="page-closing"
+            class="book-page page-closing"
+            data-page="6"
+            aria-labelledby="closing-title"
+            hidden
+        >
+
+            <div class="page-inner closing-layout">
+
+                <div
+                    id="closing-stars"
+                    class="closing-stars"
+                    aria-hidden="true"
+                ></div>
+
+                <div
+                    class="closing-moon"
+                    aria-hidden="true"
+                >
+                    ☾
+                </div>
+
+                <div
+                    class="closing-lantern tiny-lantern"
+                    aria-hidden="true"
+                >
+                    <span class="lantern-light"></span>
+                </div>
+
+
+                <div class="closing-message-container">
+
+                    <p class="closing-eyebrow">
+                        and if you remember only one thing...
+                    </p>
+
+                    <h2
+                        id="closing-title"
+                        class="closing-message"
+                        data-text="thank you for being here, and complate me."
+                    >
+                        thank you for being here, and complate me.
+                    </h2>
+
+                    <p class="closing-signature">
+                        all my love,<br>
+                        nada ♡
+                    </p>
+
+                </div>
+
+
+                <div
+                    id="closing-particles"
+                    class="local-particles"
+                    aria-hidden="true"
+                ></div>
+
+                <footer class="closing-footer">
+
+                    <p>
+                        made with love, only for sam.
+                    </p>
+
+                    <p class="closing-end">
+                        the end, but never the end of us.
+                    </p>
+
+                </footer>
+
+
+                <nav
+                    class="page-navigation closing-navigation"
+                    aria-label="Closing page navigation"
+                >
+
+                    <button
+                        class="page-back"
+                        type="button"
+                        data-prev="5"
+                    >
+                        previous page
+                    </button>
+
+                    <button
+                        id="restart-story"
+                        class="page-next"
+                        type="button"
+                    >
+                        read our little story again ♡
+                    </button>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================================================
+         GLOBAL BOOK NAVIGATION
+    ================================================== -->
+
+    <div
+        id="book-progress"
+        class="book-progress"
+        aria-label="Sketchbook reading progress"
+    >
+
+        <span
+            id="current-page-number"
+            class="current-page-number"
+        >
+            01
+        </span>
+
+        <span class="progress-divider">
+            /
+        </span>
+
+        <span class="total-page-number">
+            07
+        </span>
+
+    </div>
+
+
+    <!-- ==================================================
+         SCREEN READER ANNOUNCEMENTS
+    ================================================== -->
+
+    <div
+        id="screen-reader-status"
+        class="sr-only"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+
+    <!-- ==================================================
+         JAVASCRIPT DATA
+
+         These files must define their data before script.js
+         attempts to use it.
+    ================================================== -->
+
+    <script
+        src="./data/translations.js"
+        defer
+    ></script>
+
+    <script
+        src="./data/gifts.js"
+        defer
+    ></script>
+
+    <script
+        src="./data/jar-notes.js"
+        defer
+    ></script>
+
+    <!-- Main interaction engine -->
+
+    <script
+        src="./script.js"
+        defer
+    ></script>
+
+</body>
+</html>

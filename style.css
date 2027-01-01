@@ -1,0 +1,7354 @@
+/* ==================================================
+   BIRTHDAYFORHIM
+   A DARK ROMANTIC SKETCHBOOK
+   Made by Nada, for Sam
+================================================== */
+
+/* 01. COLORS AND DESIGN SYSTEM */
+
+:root {
+    color-scheme: dark;
+
+    --midnight: #111014;
+    --charcoal: #171419;
+    --graphite: #211d25;
+    --graphite-light: #2c2530;
+
+    --dusty-rose: #c98f9f;
+    --soft-blush: #f0b9c7;
+    --rose-dark: #895e70;
+
+    --antique-cream: #f4e6d5;
+    --muted-lavender: #a99abf;
+    --champagne-gold: #d8ba85;
+
+    --text-primary: #f4e6d5;
+    --text-secondary: #c7b8b8;
+    --text-muted: #9a8994;
+
+    --border-soft: rgba(240, 185, 199, 0.14);
+    --border-gold: rgba(216, 186, 133, 0.25);
+
+    --glow-pink: 0 0 24px rgba(240, 185, 199, 0.16);
+    --glow-gold: 0 0 28px rgba(216, 186, 133, 0.2);
+
+    --font-serif: Georgia, "Times New Roman", serif;
+    --font-handwritten: "Segoe Print", "Bradley Hand", cursive;
+    --font-mono: "Courier New", Courier, monospace;
+
+    --page-width: 1080px;
+    --page-padding: clamp(20px, 5vw, 64px);
+
+    --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-page: cubic-bezier(0.65, 0, 0.25, 1);
+}
+
+
+/* 02. RESET */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+    background: var(--midnight);
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    margin: 0;
+    overflow-x: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 20%,
+            rgba(93, 60, 83, 0.13),
+            transparent 55%
+        ),
+        var(--midnight);
+
+    color: var(--text-primary);
+    font-family: var(--font-serif);
+
+    -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    color: inherit;
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+a {
+    color: inherit;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+::selection {
+    background: var(--dusty-rose);
+    color: var(--midnight);
+}
+
+:focus-visible {
+    outline: 2px solid var(--champagne-gold);
+    outline-offset: 5px;
+}
+
+.sr-only {
+    position: absolute !important;
+
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* 03. GLOBAL ATMOSPHERE */
+
+.sketchbook-atmosphere {
+    position: fixed;
+    inset: 0;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+.paper-grain {
+    position: absolute;
+    inset: 0;
+
+    opacity: 0.25;
+
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0,
+            transparent 3px,
+            rgba(255, 255, 255, 0.012) 4px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0,
+            transparent 5px,
+            rgba(0, 0, 0, 0.035) 6px
+        );
+}
+
+.ambient-glow {
+    position: absolute;
+
+    width: min(60vw, 650px);
+    aspect-ratio: 1;
+
+    border-radius: 50%;
+    filter: blur(85px);
+
+    opacity: 0.17;
+}
+
+.ambient-glow--rose {
+    top: -25%;
+    left: -20%;
+    background: var(--dusty-rose);
+}
+
+.ambient-glow--lavender {
+    bottom: -35%;
+    right: -20%;
+    background: var(--muted-lavender);
+}
+
+.stars-layer,
+.fireflies-layer,
+.particles-layer,
+.local-particles {
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.stars-layer {
+    opacity: 0.75;
+}
+
+.fireflies-layer {
+    opacity: 0.9;
+}
+
+.particles-layer {
+    opacity: 0.8;
+}
+
+
+/* 04. PARTICLE ELEMENTS */
+
+.star-particle {
+    position: absolute;
+
+    width: 2px;
+    height: 2px;
+
+    border-radius: 50%;
+    background: var(--antique-cream);
+
+    box-shadow:
+        0 0 7px rgba(244, 230, 213, 0.7);
+
+    animation: starTwinkle 4s ease-in-out infinite;
+}
+
+.firefly-particle {
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+    background: var(--champagne-gold);
+
+    box-shadow:
+        0 0 8px rgba(216, 186, 133, 0.7),
+        0 0 20px rgba(216, 186, 133, 0.25);
+
+    animation: fireflyFloat 7s ease-in-out infinite;
+}
+
+.romantic-particle {
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+    background: var(--soft-blush);
+
+    box-shadow:
+        0 0 9px rgba(240, 185, 199, 0.6);
+
+    animation: particleRise 4s ease-out forwards;
+}
+
+
+/* 05. SKETCHBOOK STRUCTURE */
+
+.sketchbook {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    perspective: 1800px;
+}
+
+.book-page {
+    position: relative;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 35%,
+            rgba(70, 47, 63, 0.13),
+            transparent 65%
+        ),
+        linear-gradient(
+            145deg,
+            #171419,
+            #111014 75%
+        );
+}
+
+.book-page::before {
+    content: "";
+
+    position: absolute;
+    inset: 12px;
+
+    border: 1px solid rgba(216, 186, 133, 0.08);
+    border-radius: 4px;
+
+    pointer-events: none;
+    z-index: 5;
+}
+
+.book-page::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.22),
+            transparent 9%,
+            transparent 91%,
+            rgba(0, 0, 0, 0.18)
+        );
+
+    pointer-events: none;
+}
+
+.page-inner {
+    position: relative;
+    z-index: 2;
+
+    width: min(100%, var(--page-width));
+
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    margin: 0 auto;
+
+    padding:
+        clamp(76px, 9vh, 110px)
+        var(--page-padding)
+        clamp(90px, 10vh, 120px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.book-page.is-entering {
+    animation: pageEnter 850ms var(--ease-page) both;
+}
+
+.book-page.is-leaving {
+    animation: pageLeave 650ms var(--ease-page) both;
+}
+
+/* ==================================================
+   06. ROMANTIC TYPOGRAPHY
+================================================== */
+
+.eyebrow,
+.chapter-number,
+.chapter-subtitle,
+.handwritten-caption,
+.page-footnote,
+.compartment-caption,
+.voice-footnote {
+    font-family: var(--font-handwritten);
+    font-weight: 400;
+}
+
+/* Small chapter labels */
+
+.eyebrow,
+.chapter-number {
+    color: var(--champagne-gold);
+
+    font-size: 0.78rem;
+    letter-spacing: 0.2em;
+
+    text-transform: lowercase;
+}
+
+/* Chapter heading container */
+
+.chapter-heading {
+    width: 100%;
+    max-width: 750px;
+
+    margin-bottom: clamp(25px, 5vh, 55px);
+
+    text-align: center;
+}
+
+/* Main chapter titles */
+
+.chapter-heading h2 {
+    margin: 14px 0;
+
+    font-family: var(--font-serif);
+    font-size: clamp(2.1rem, 5vw, 4rem);
+    font-weight: 400;
+    font-style: italic;
+
+    line-height: 1.15;
+
+    color: var(--antique-cream);
+
+    text-shadow:
+        0 0 30px rgba(240, 185, 199, 0.12);
+}
+
+/* Small romantic subtitles */
+
+.chapter-subtitle {
+    margin: 0;
+
+    color: var(--dusty-rose);
+
+    font-size: clamp(0.78rem, 2vw, 1rem);
+    line-height: 1.8;
+}
+
+/* Handwritten annotations */
+
+.handwritten-caption {
+    color: var(--dusty-rose);
+
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+
+/* ==================================================
+   07. ROMANTIC BUTTONS
+================================================== */
+
+.romantic-button,
+.page-next,
+.page-back,
+.spotify-link,
+.note-close-button {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    min-height: 46px;
+
+    padding: 12px 24px;
+
+    border: 1px solid var(--border-gold);
+    border-radius: 3px;
+
+    background: rgba(33, 29, 37, 0.75);
+
+    color: var(--antique-cream);
+
+    font-family: var(--font-handwritten);
+    font-size: 0.82rem;
+
+    line-height: 1.5;
+
+    text-align: center;
+    text-decoration: none;
+
+    transition:
+        background 250ms ease,
+        border-color 250ms ease,
+        color 250ms ease,
+        transform 250ms ease,
+        box-shadow 250ms ease;
+}
+
+/* Hover effects */
+
+.romantic-button:hover,
+.page-next:not(:disabled):hover,
+.page-back:hover,
+.spotify-link:hover,
+.note-close-button:hover {
+    background: rgba(201, 143, 159, 0.12);
+
+    border-color: var(--dusty-rose);
+
+    color: var(--soft-blush);
+
+    transform: translateY(-2px);
+
+    box-shadow: var(--glow-pink);
+}
+
+/* Navigation layout */
+
+.page-navigation {
+    width: 100%;
+    max-width: 760px;
+
+    margin-top: auto;
+    padding-top: 55px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 16px;
+}
+
+/* Previous page */
+
+.page-back {
+    background: transparent;
+
+    border-color: rgba(244, 230, 213, 0.12);
+
+    color: var(--text-muted);
+}
+
+/* Locked buttons */
+
+.page-next.is-locked,
+.page-next:disabled {
+    opacity: 0.45;
+
+    border-color: rgba(244, 230, 213, 0.12);
+
+    box-shadow: none;
+
+    cursor: not-allowed;
+}
+
+/* Important:
+   JavaScript will control the actual page locks.
+   CSS only provides the locked appearance.
+*/
+
+
+/* ==================================================
+   08. BOOK PROGRESS INDICATOR
+================================================== */
+
+.book-progress {
+    position: fixed;
+
+    right: 28px;
+    bottom: 25px;
+
+    z-index: 100;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    font-family: var(--font-mono);
+
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+
+    color: var(--text-muted);
+}
+
+.current-page-number {
+    color: var(--soft-blush);
+}
+
+.progress-divider {
+    color: var(--rose-dark);
+}
+
+
+/* ==================================================
+   09. GLOBAL AUDIO CONTROL
+================================================== */
+
+.global-audio-controls {
+    position: fixed;
+
+    top: 24px;
+    right: 28px;
+
+    z-index: 100;
+}
+
+.audio-toggle {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    min-height: 42px;
+
+    padding: 8px 13px;
+
+    border: 1px solid var(--border-soft);
+    border-radius: 30px;
+
+    background: rgba(17, 16, 20, 0.8);
+
+    backdrop-filter: blur(12px);
+
+    color: var(--dusty-rose);
+
+    font-family: var(--font-handwritten);
+    font-size: 0.7rem;
+
+    transition:
+        border-color 250ms ease,
+        box-shadow 250ms ease;
+}
+
+.audio-toggle-icon {
+    font-size: 1.1rem;
+
+    color: var(--champagne-gold);
+}
+
+.audio-toggle:hover {
+    border-color: var(--dusty-rose);
+
+    box-shadow: var(--glow-pink);
+}
+
+
+/* ==================================================
+   10. ASCII ART TYPOGRAPHY ENGINE
+================================================== */
+
+/*
+   Python will generate the actual artwork.
+
+   JavaScript will insert the generated typography
+   into the HTML artwork containers.
+
+   CSS controls the visual appearance.
+
+   The artwork uses monospace typography so that
+   its proportions remain consistent.
+*/
+
+.ascii-art {
+    display: block;
+
+    max-width: 100%;
+
+    margin: 0 auto;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-mono);
+
+    font-size: var(--ascii-font-size, 8px);
+
+    font-weight: 400;
+
+    line-height: 1.08;
+
+    letter-spacing: 0;
+
+    white-space: pre;
+
+    text-align: center;
+
+    overflow: visible;
+
+    font-variant-ligatures: none;
+
+    font-feature-settings: "liga" 0;
+
+    text-shadow:
+        0 0 12px rgba(240, 185, 199, 0.12);
+}
+
+
+/* ASCII color variations */
+
+.ascii-art .tone-rose {
+    color: var(--dusty-rose);
+}
+
+.ascii-art .tone-blush {
+    color: var(--soft-blush);
+}
+
+.ascii-art .tone-cream {
+    color: var(--antique-cream);
+}
+
+.ascii-art .tone-gold {
+    color: var(--champagne-gold);
+}
+
+.ascii-art .tone-lavender {
+    color: var(--muted-lavender);
+}
+
+.ascii-art .tone-dim {
+    color: var(--rose-dark);
+}
+
+
+/* Clickable ASCII artwork */
+
+.ascii-art-button {
+    display: block;
+
+    width: 100%;
+
+    padding: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    text-align: center;
+}
+
+.ascii-art-button:focus-visible {
+    outline-offset: 12px;
+}
+
+
+/* ==================================================
+   11. GLOWING SKETCHBOOK LANTERNS
+================================================== */
+
+/*
+   Small lanterns will appear near:
+   - Sakura bouquet
+   - Birthday letter
+   - Closing page
+
+   The lanterns use CSS lighting effects.
+*/
+
+.tiny-lantern {
+    position: relative;
+
+    width: 24px;
+    height: 35px;
+
+    border: 1px solid rgba(216, 186, 133, 0.5);
+
+    border-radius: 4px 4px 7px 7px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(216, 186, 133, 0.06),
+            rgba(216, 186, 133, 0.18),
+            rgba(216, 186, 133, 0.06)
+        );
+
+    box-shadow:
+        0 0 20px rgba(216, 186, 133, 0.13),
+        inset 0 0 10px rgba(216, 186, 133, 0.15);
+
+    animation:
+        lanternSway 6s ease-in-out infinite;
+}
+
+/* Lantern handle */
+
+.tiny-lantern::before {
+    content: "";
+
+    position: absolute;
+
+    width: 12px;
+    height: 8px;
+
+    left: 5px;
+    top: -9px;
+
+    border: 1px solid rgba(216, 186, 133, 0.55);
+
+    border-bottom: 0;
+
+    border-radius: 8px 8px 0 0;
+}
+
+/* Glowing light inside */
+
+.lantern-light {
+    position: absolute;
+
+    inset: 7px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 215, 151, 0.8);
+
+    filter: blur(5px);
+
+    animation:
+        lanternFlicker 3s ease-in-out infinite;
+}
+
+/* ============================================================
+   BIRTHDAYFORHIM
+   STYLE.CSS - PART 3
+
+   PAGE 01:
+   THE TYPOGRAPHIC ENVELOPE
+   THE SAKURA BOUQUET
+
+   Made with love by Nada, for Sam.
+============================================================ */
+
+
+/* ============================================================
+   12. ENVELOPE PAGE ATMOSPHERE
+============================================================ */
+
+.page-envelope {
+    position: relative;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 50%,
+            rgba(90, 53, 75, 0.16),
+            transparent 60%
+        ),
+        radial-gradient(
+            ellipse at 80% 20%,
+            rgba(169, 154, 191, 0.05),
+            transparent 45%
+        ),
+        var(--midnight);
+}
+
+
+/* Main envelope layout */
+
+.envelope-layout {
+    position: relative;
+
+    justify-content: center;
+
+    gap: 35px;
+}
+
+
+/* Envelope heading */
+
+.envelope-heading {
+    position: relative;
+    z-index: 3;
+
+    width: 100%;
+
+    text-align: center;
+}
+
+.envelope-heading .eyebrow {
+    margin-bottom: 20px;
+
+    color: var(--champagne-gold);
+
+    animation:
+        envelopeTextAppear 2s ease both;
+}
+
+.envelope-heading .handwritten-caption {
+    color: var(--dusty-rose);
+
+    font-size: clamp(0.8rem, 2vw, 1rem);
+
+    font-style: italic;
+
+    letter-spacing: 0.03em;
+
+    animation:
+        envelopeTextAppear 2.5s ease both;
+}
+
+
+/* ============================================================
+   13. DECORATIVE NIGHT SKY
+============================================================ */
+
+.page-ornaments {
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+.ornament {
+    position: absolute;
+
+    color: var(--champagne-gold);
+
+    opacity: 0.6;
+
+    text-shadow:
+        0 0 15px rgba(216, 186, 133, 0.2);
+
+    animation:
+        starTwinkle 5s ease-in-out infinite;
+}
+
+
+/* Small star */
+
+.ornament-star {
+    top: 19%;
+    left: 15%;
+
+    font-size: 24px;
+}
+
+
+/* Crescent moon */
+
+.ornament-moon {
+    top: 14%;
+    right: 17%;
+
+    font-size: 32px;
+
+    color: var(--muted-lavender);
+}
+
+
+/* Tiny sparkle */
+
+.ornament-sparkle {
+    bottom: 22%;
+    right: 20%;
+
+    font-size: 19px;
+}
+
+
+/* ============================================================
+   14. TYPOGRAPHIC ENVELOPE SCENE
+============================================================ */
+
+.envelope-scene {
+    position: relative;
+
+    width: 100%;
+    max-width: 900px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 35px;
+
+    margin: 10px auto;
+}
+
+
+/* ============================================================
+   15. MAIN ASCII ENVELOPE
+============================================================ */
+
+/*
+   The envelope will be generated using Python.
+
+   The repeated words:
+
+       i love you
+
+   will form the actual envelope silhouette.
+
+   This CSS controls:
+   - Typography appearance
+   - Color
+   - Glow
+   - Reveal animation
+   - Opening animation
+
+   The Python generator will control the shape.
+*/
+
+.ascii-envelope {
+    --ascii-font-size: clamp(3px, 0.7vw, 8px);
+
+    position: relative;
+
+    display: block;
+
+    width: max-content;
+    max-width: 100%;
+
+    margin: 0 auto;
+
+    color: var(--dusty-rose);
+
+    font-family: var(--font-mono);
+
+    font-weight: 400;
+
+    line-height: 1.08;
+
+    letter-spacing: 0;
+
+    white-space: pre;
+
+    text-align: center;
+
+    transform-origin: center center;
+
+    filter:
+        drop-shadow(
+            0 0 20px rgba(201, 143, 159, 0.14)
+        );
+
+    transition:
+        filter 700ms ease,
+        opacity 700ms ease;
+}
+
+
+/* Gentle glow around the envelope */
+
+.ascii-envelope::before {
+    content: "";
+
+    position: absolute;
+
+    inset: -20px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(201, 143, 159, 0.055),
+            transparent 70%
+        );
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+
+/* Envelope reveal animation */
+
+.ascii-envelope.is-revealing {
+    animation:
+        envelopeAppear 2.5s var(--ease-soft) both;
+}
+
+
+/* Envelope opening animation */
+
+.ascii-envelope.is-opening {
+    animation:
+        envelopeOpen 1.5s var(--ease-soft) forwards;
+}
+
+
+/* Optional typing cursor for the reveal */
+
+.ascii-envelope.is-typing::after {
+    content: "";
+
+    display: inline-block;
+
+    width: 2px;
+    height: 1em;
+
+    margin-left: 4px;
+
+    background: var(--soft-blush);
+
+    vertical-align: middle;
+
+    animation:
+        envelopeCursorBlink 800ms steps(1) infinite;
+}
+
+
+/* Envelope color variations */
+
+.ascii-envelope .tone-rose {
+    color: var(--dusty-rose);
+}
+
+.ascii-envelope .tone-blush {
+    color: var(--soft-blush);
+}
+
+.ascii-envelope .tone-cream {
+    color: var(--antique-cream);
+}
+
+.ascii-envelope .tone-gold {
+    color: var(--champagne-gold);
+}
+
+
+/* ============================================================
+   16. OPEN THE LETTER BUTTON
+============================================================ */
+
+.envelope-open-button {
+    position: relative;
+
+    z-index: 5;
+
+    padding: 14px 32px;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.9rem;
+
+    letter-spacing: 0.05em;
+
+    border: 1px solid rgba(240, 185, 199, 0.4);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(201, 143, 159, 0.12),
+            rgba(33, 29, 37, 0.7)
+        );
+
+    box-shadow: var(--glow-pink);
+
+    animation:
+        envelopeButtonBreathe 4s ease-in-out infinite;
+}
+
+
+/* Fine sketch-like border */
+
+.envelope-open-button::after {
+    content: "";
+
+    position: absolute;
+
+    inset: -7px;
+
+    border: 1px solid rgba(240, 185, 199, 0.1);
+
+    pointer-events: none;
+
+    transition:
+        border-color 350ms ease,
+        transform 350ms ease;
+}
+
+
+/* Hover interaction */
+
+.envelope-open-button:hover {
+    color: var(--antique-cream);
+
+    border-color: var(--soft-blush);
+
+    background:
+        rgba(201, 143, 159, 0.2);
+
+    box-shadow:
+        0 0 20px rgba(240, 185, 199, 0.18),
+        0 0 45px rgba(240, 185, 199, 0.08);
+}
+
+.envelope-open-button:hover::after {
+    border-color: rgba(240, 185, 199, 0.25);
+
+    transform: scale(1.04);
+}
+
+
+/* ============================================================
+   17. ENVELOPE PARTICLES
+============================================================ */
+
+#envelope-particles {
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 4;
+}
+
+
+/* Individual envelope particles */
+
+.envelope-particle {
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+
+    background: var(--soft-blush);
+
+    box-shadow:
+        0 0 8px rgba(240, 185, 199, 0.6);
+
+    opacity: 0;
+
+    animation:
+        envelopeParticleFloat 4s ease-out forwards;
+}
+
+
+/* ============================================================
+   18. SAKURA REVEAL SCENE
+============================================================ */
+
+.sakura-scene {
+    position: relative;
+
+    width: 100%;
+    min-height: 450px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 24px;
+
+    margin: 0 auto;
+
+    animation:
+        sakuraSceneReveal 1.5s var(--ease-soft) both;
+}
+
+
+/* Soft background illumination */
+
+.sakura-scene::before {
+    content: "";
+
+    position: absolute;
+
+    width: min(80vw, 650px);
+    height: 400px;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(201, 143, 159, 0.085),
+            rgba(169, 154, 191, 0.035) 45%,
+            transparent 75%
+        );
+
+    filter: blur(30px);
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+
+/* ============================================================
+   19. ASCII SAKURA BOUQUET
+============================================================ */
+
+/*
+   Python will create a bouquet using typography.
+
+   The flowers will bloom progressively.
+
+   The stems and petals can use separate
+   color classes for a layered appearance.
+*/
+
+.ascii-sakura {
+    --ascii-font-size: clamp(3px, 0.65vw, 7px);
+
+    position: relative;
+
+    z-index: 3;
+
+    display: block;
+
+    max-width: 100%;
+
+    margin: 0 auto;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-mono);
+
+    line-height: 1.08;
+
+    white-space: pre;
+
+    text-align: center;
+
+    transform-origin: bottom center;
+
+    filter:
+        drop-shadow(
+            0 0 18px rgba(240, 185, 199, 0.17)
+        );
+}
+
+
+/* Blooming state */
+
+.ascii-sakura.is-blooming {
+    animation:
+        sakuraBouquetBloom 2.5s var(--ease-soft) both;
+}
+
+
+/* Petal color */
+
+.ascii-sakura .sakura-petal {
+    color: var(--soft-blush);
+
+    text-shadow:
+        0 0 9px rgba(240, 185, 199, 0.25);
+}
+
+
+/* Darker petals */
+
+.ascii-sakura .sakura-petal-dark {
+    color: var(--dusty-rose);
+}
+
+
+/* Flower centers */
+
+.ascii-sakura .sakura-center {
+    color: var(--champagne-gold);
+
+    text-shadow:
+        0 0 8px rgba(216, 186, 133, 0.35);
+}
+
+
+/* Flower stems */
+
+.ascii-sakura .sakura-stem {
+    color: var(--rose-dark);
+}
+
+
+/* Individual blooming flowers */
+
+.ascii-sakura .sakura-flower {
+    display: inline;
+
+    opacity: 0;
+
+    animation:
+        sakuraFlowerBloom 1.5s var(--ease-soft) forwards;
+
+    animation-delay:
+        var(--bloom-delay, 0s);
+}
+
+
+/* ============================================================
+   20. MULTILINGUAL LOVE TYPOGRAPHY SWIRLS
+============================================================ */
+
+/*
+   JavaScript will place multilingual phrases
+   along curved paths.
+
+   Example phrases:
+
+   i love you
+   je t'aime
+   te amo
+   ich liebe dich
+   ti amo
+   aku cinta kamu
+
+   The words will form flowing decorative shapes
+   around the bouquet.
+
+   They are not random background text.
+*/
+
+.typography-swirl {
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    font-family: var(--font-mono);
+
+    font-size: clamp(5px, 0.65vw, 8px);
+
+    line-height: 1.5;
+
+    color: var(--muted-lavender);
+
+    opacity: 0.55;
+}
+
+
+/* Swirls behind the bouquet */
+
+.swirl-back {
+    z-index: 1;
+
+    opacity: 0.45;
+}
+
+
+/* Swirls in front of the bouquet */
+
+.swirl-front {
+    z-index: 4;
+
+    opacity: 0.3;
+}
+
+
+/* Individual phrase particles */
+
+.love-swirl-word {
+    position: absolute;
+
+    display: inline-block;
+
+    white-space: nowrap;
+
+    color: var(--dusty-rose);
+
+    font-family: var(--font-mono);
+
+    font-size: inherit;
+
+    opacity: 0;
+
+    transform-origin: center;
+
+    animation:
+        loveSwirlReveal 2s ease forwards;
+
+    animation-delay:
+        var(--swirl-delay, 0s);
+}
+
+
+/* Alternate colors */
+
+.love-swirl-word:nth-child(3n) {
+    color: var(--muted-lavender);
+}
+
+.love-swirl-word:nth-child(5n) {
+    color: var(--champagne-gold);
+}
+
+.love-swirl-word:nth-child(7n) {
+    color: var(--antique-cream);
+}
+
+
+/* ============================================================
+   21. FLOATING SAKURA PETALS
+============================================================ */
+
+#sakura-particles {
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 5;
+}
+
+
+/* Petals inserted by JavaScript */
+
+.falling-sakura-petal {
+    position: absolute;
+
+    width: 7px;
+    height: 10px;
+
+    border-radius:
+        80% 20% 70% 30%;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--soft-blush),
+            var(--dusty-rose)
+        );
+
+    opacity: 0;
+
+    box-shadow:
+        0 0 8px rgba(240, 185, 199, 0.15);
+
+    animation:
+        sakuraPetalFall
+        var(--fall-duration, 7s)
+        linear infinite;
+
+    animation-delay:
+        var(--fall-delay, 0s);
+}
+
+
+/* ============================================================
+   22. SAKURA CAPTION
+============================================================ */
+
+.sakura-caption {
+    position: relative;
+
+    z-index: 6;
+
+    margin: 12px 0;
+
+    color: var(--antique-cream);
+
+    font-family: var(--font-handwritten);
+
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+
+    font-style: italic;
+
+    text-align: center;
+
+    text-shadow: var(--glow-pink);
+
+    animation:
+        sakuraCaptionReveal 1.5s ease both;
+}
+
+
+/* Sakura lantern */
+
+.sakura-lantern {
+    position: absolute;
+
+    right: 13%;
+    bottom: 18%;
+
+    z-index: 5;
+}
+
+
+/* ============================================================
+   23. TURN THE PAGE BUTTON
+============================================================ */
+
+.sakura-scene .romantic-button {
+    position: relative;
+
+    z-index: 7;
+
+    margin-top: 15px;
+
+    padding: 13px 30px;
+
+    color: var(--soft-blush);
+
+    border-color:
+        rgba(240, 185, 199, 0.3);
+
+    background:
+        rgba(33, 29, 37, 0.85);
+}
+
+.sakura-scene .romantic-button:hover {
+    color: var(--antique-cream);
+
+    border-color: var(--soft-blush);
+
+    box-shadow: var(--glow-pink);
+}
+
+
+/* ============================================================
+   24. PAGE FOOTNOTES
+============================================================ */
+
+.page-footnote {
+    position: absolute;
+
+    bottom: 45px;
+
+    left: var(--page-padding);
+    right: var(--page-padding);
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+
+    color: var(--text-muted);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.68rem;
+
+    letter-spacing: 0.05em;
+}
+
+
+/* ============================================================
+   25. ENVELOPE ANIMATION KEYFRAMES
+============================================================ */
+
+/* Heading text reveal */
+
+@keyframes envelopeTextAppear {
+    from {
+        opacity: 0;
+
+        transform: translateY(12px);
+
+        filter: blur(4px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* Envelope gradually appears */
+
+@keyframes envelopeAppear {
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(20px)
+            scale(0.96);
+
+        filter: blur(8px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+        filter: blur(0);
+    }
+}
+
+
+/* Envelope opens and disappears */
+
+@keyframes envelopeOpen {
+    0% {
+        opacity: 1;
+
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+
+        transform:
+            scale(1.06)
+            rotateX(12deg);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translateY(-35px)
+            scale(1.15);
+    }
+}
+
+
+/* Typing cursor */
+
+@keyframes envelopeCursorBlink {
+    0%, 49% {
+        opacity: 1;
+    }
+
+    50%, 100% {
+        opacity: 0;
+    }
+}
+
+
+/* Open button gently breathes */
+
+@keyframes envelopeButtonBreathe {
+    0%, 100% {
+        box-shadow:
+            0 0 15px rgba(240, 185, 199, 0.1);
+    }
+
+    50% {
+        box-shadow:
+            0 0 25px rgba(240, 185, 199, 0.2);
+    }
+}
+
+
+/* Envelope particles float away */
+
+@keyframes envelopeParticleFloat {
+    0% {
+        opacity: 0;
+
+        transform:
+            translateY(0)
+            scale(0.4);
+    }
+
+    25% {
+        opacity: 0.8;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translateY(-90px)
+            scale(0.1);
+    }
+}
+
+
+/* ============================================================
+   26. SAKURA ANIMATION KEYFRAMES
+============================================================ */
+
+/* Sakura scene appears */
+
+@keyframes sakuraSceneReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(30px);
+
+        filter: blur(7px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* Bouquet grows upward */
+
+@keyframes sakuraBouquetBloom {
+    0% {
+        opacity: 0;
+
+        transform:
+            scale(0.8)
+            translateY(30px);
+
+        filter: blur(8px);
+    }
+
+    60% {
+        opacity: 1;
+
+        filter: blur(1px);
+    }
+
+    100% {
+        opacity: 1;
+
+        transform:
+            scale(1)
+            translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* Individual flowers bloom */
+
+@keyframes sakuraFlowerBloom {
+    0% {
+        opacity: 0;
+
+        filter: brightness(0.5);
+    }
+
+    60% {
+        opacity: 0.7;
+
+        filter: brightness(1.3);
+    }
+
+    100% {
+        opacity: 1;
+
+        filter: brightness(1);
+    }
+}
+
+
+/* Multilingual love phrases appear */
+
+@keyframes loveSwirlReveal {
+    0% {
+        opacity: 0;
+
+        filter: blur(4px);
+    }
+
+    100% {
+        opacity: 0.8;
+
+        filter: blur(0);
+    }
+}
+
+
+/* Falling sakura petals */
+
+@keyframes sakuraPetalFall {
+    0% {
+        opacity: 0;
+
+        transform:
+            translate3d(0, -30px, 0)
+            rotate(0deg);
+    }
+
+    15% {
+        opacity: 0.8;
+    }
+
+    85% {
+        opacity: 0.6;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translate3d(
+                var(--petal-drift, 70px),
+                450px,
+                0
+            )
+            rotate(540deg);
+    }
+}
+
+
+/* Caption appears */
+
+@keyframes sakuraCaptionReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+/* ============================================================
+   27. ENVELOPE MOBILE ADJUSTMENTS
+============================================================ */
+
+@media (max-width: 768px) {
+
+    .envelope-layout {
+        gap: 28px;
+    }
+
+    .envelope-scene {
+        gap: 28px;
+    }
+
+    .ascii-envelope {
+        --ascii-font-size:
+            clamp(2px, 0.85vw, 5px);
+    }
+
+    .ascii-sakura {
+        --ascii-font-size:
+            clamp(2px, 0.75vw, 5px);
+    }
+
+    .sakura-scene {
+        min-height: 380px;
+    }
+
+    .sakura-lantern {
+        right: 8%;
+        bottom: 20%;
+    }
+
+    .ornament-star {
+        left: 8%;
+    }
+
+    .ornament-moon {
+        right: 9%;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .envelope-layout {
+        gap: 25px;
+    }
+
+    .envelope-heading {
+        padding: 0 15px;
+    }
+
+    .envelope-scene {
+        gap: 25px;
+    }
+
+    .ascii-envelope {
+        --ascii-font-size:
+            clamp(1.7px, 0.85vw, 3.5px);
+    }
+
+    .ascii-sakura {
+        --ascii-font-size:
+            clamp(1.7px, 0.8vw, 3.5px);
+    }
+
+    .sakura-scene {
+        min-height: 350px;
+    }
+
+    .sakura-caption {
+        font-size: 1rem;
+    }
+
+    .sakura-lantern {
+        right: 4%;
+    }
+
+    .typography-swirl {
+        font-size: 5px;
+    }
+
+    .page-footnote {
+        bottom: 55px;
+
+        font-size: 0.6rem;
+    }
+}
+
+
+/* ============================================================
+   END OF STYLE.CSS - PART 3
+
+   Next:
+   Part 4 - Birthday Letter & Mini-Game
+============================================================ */
+/* ============================================================
+   BIRTHDAYFORHIM
+   STYLE.CSS - PART 4
+
+   PAGE 02:
+   THE BIRTHDAY LETTER
+   THE FIVE-HEART MINI-GAME
+
+   Made with love by Nada, for Sam.
+============================================================ */
+
+
+/* ============================================================
+   28. BIRTHDAY LETTER PAGE
+============================================================ */
+
+.page-letter {
+    position: relative;
+
+    background:
+        radial-gradient(
+            ellipse at 20% 35%,
+            rgba(216, 186, 133, 0.06),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 85% 70%,
+            rgba(201, 143, 159, 0.055),
+            transparent 50%
+        ),
+        #171419;
+}
+
+
+/* Main letter layout */
+
+.letter-layout {
+    max-width: 960px;
+}
+
+
+/* ============================================================
+   29. ANTIQUE SKETCHBOOK LETTER
+============================================================ */
+
+.birthday-letter {
+    position: relative;
+
+    width: 100%;
+    max-width: 720px;
+
+    padding: clamp(30px, 6vw, 70px);
+
+    border: 1px solid rgba(216, 186, 133, 0.14);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(244, 230, 213, 0.035),
+            rgba(244, 230, 213, 0.008)
+        ),
+        #211d25;
+
+    box-shadow:
+        0 20px 80px rgba(0, 0, 0, 0.2),
+        inset 0 0 60px rgba(0, 0, 0, 0.12);
+
+    transform: rotate(-0.35deg);
+
+    animation:
+        letterPaperReveal 1.2s var(--ease-soft) both;
+}
+
+
+/* Fine inner paper border */
+
+.birthday-letter::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 12px;
+
+    border: 1px solid rgba(216, 186, 133, 0.08);
+
+    pointer-events: none;
+}
+
+
+/* Subtle paper highlight */
+
+.birthday-letter::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 15%,
+            rgba(244, 230, 213, 0.035),
+            transparent 50%
+        );
+
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   30. HANDWRITTEN LETTER CONTENT
+============================================================ */
+
+.letter-content {
+    position: relative;
+
+    z-index: 2;
+
+    color: var(--antique-cream);
+
+    font-family: var(--font-handwritten);
+
+    font-size: clamp(0.88rem, 1.6vw, 1.05rem);
+
+    font-weight: 400;
+
+    line-height: 2.15;
+
+    letter-spacing: 0.015em;
+}
+
+
+/* Individual paragraphs */
+
+.letter-content p {
+    margin: 0 0 25px;
+}
+
+
+/* Opening greeting */
+
+.letter-content p:first-child {
+    color: var(--soft-blush);
+
+    font-size: 1.15em;
+
+    font-style: italic;
+
+    text-shadow:
+        0 0 15px rgba(240, 185, 199, 0.12);
+}
+
+
+/* Final signature */
+
+.letter-signature {
+    margin-top: 35px !important;
+
+    color: var(--dusty-rose);
+
+    font-size: 1.1em;
+
+    font-style: italic;
+
+    line-height: 2;
+}
+
+
+/* Gentle paragraph reveal */
+
+.letter-content p {
+    animation:
+        letterParagraphReveal 1s ease both;
+}
+
+.letter-content p:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.letter-content p:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.letter-content p:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.letter-content p:nth-child(4) {
+    animation-delay: 0.55s;
+}
+
+.letter-content p:nth-child(5) {
+    animation-delay: 0.7s;
+}
+
+.letter-content p:nth-child(6) {
+    animation-delay: 0.85s;
+}
+
+.letter-content p:nth-child(7) {
+    animation-delay: 1s;
+}
+
+
+/* ============================================================
+   31. LETTER DECORATIONS
+============================================================ */
+
+.letter-decoration {
+    position: absolute;
+
+    color: var(--dusty-rose);
+
+    opacity: 0.6;
+
+    pointer-events: none;
+}
+
+
+/* Small flower */
+
+.letter-flower {
+    top: 25px;
+    right: 30px;
+
+    font-size: 27px;
+
+    transform: rotate(20deg);
+
+    animation:
+        letterFlowerFloat 6s ease-in-out infinite;
+}
+
+
+/* Additional sketch-like flower detail */
+
+.letter-flower::after {
+    content: "⋆";
+
+    position: absolute;
+
+    top: 20px;
+    right: -10px;
+
+    color: var(--champagne-gold);
+
+    font-size: 12px;
+
+    opacity: 0.65;
+}
+
+
+/* ============================================================
+   32. LETTER LANTERN
+============================================================ */
+
+.letter-lantern {
+    position: absolute;
+
+    top: 30%;
+    right: -12px;
+
+    z-index: 4;
+}
+
+
+/* Soft lantern illumination */
+
+.letter-lantern::after {
+    content: "";
+
+    position: absolute;
+
+    width: 110px;
+    height: 110px;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(216, 186, 133, 0.11),
+            transparent 70%
+        );
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+
+/* ============================================================
+   33. TINY ASCII BUNNY
+============================================================ */
+
+/*
+   The bunny is intentionally tiny.
+
+   It should look like a small sketch
+   sitting near the bottom of the letter,
+   not like a large cartoon illustration.
+*/
+
+.letter-animal {
+    position: absolute;
+
+    right: 20px;
+    bottom: 5px;
+
+    z-index: 3;
+
+    margin: 0;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-mono);
+
+    font-size: 10px;
+
+    line-height: 1.15;
+
+    letter-spacing: 0;
+
+    white-space: pre;
+
+    opacity: 0.8;
+
+    text-shadow:
+        0 0 8px rgba(240, 185, 199, 0.12);
+
+    animation:
+        bunnyBreathe 5s ease-in-out infinite;
+}
+
+
+/* ============================================================
+   34. MINI-GAME CONTAINER
+============================================================ */
+
+.letter-mini-game {
+    position: relative;
+
+    width: 100%;
+    max-width: 720px;
+
+    margin-top: 65px;
+
+    padding: clamp(24px, 4vw, 40px);
+
+    border: 1px dashed rgba(201, 143, 159, 0.3);
+
+    border-radius: 5px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 20%,
+            rgba(201, 143, 159, 0.055),
+            transparent 70%
+        ),
+        rgba(33, 29, 37, 0.5);
+
+    box-shadow:
+        inset 0 0 35px rgba(0, 0, 0, 0.08);
+
+    animation:
+        gameContainerReveal 1.2s ease both;
+}
+
+
+/* Small decorative corner marks */
+
+.letter-mini-game::before,
+.letter-mini-game::after {
+    content: "✧";
+
+    position: absolute;
+
+    color: var(--champagne-gold);
+
+    font-size: 15px;
+
+    opacity: 0.5;
+
+    pointer-events: none;
+}
+
+.letter-mini-game::before {
+    top: 12px;
+    left: 15px;
+}
+
+.letter-mini-game::after {
+    bottom: 12px;
+    right: 15px;
+}
+
+
+/* ============================================================
+   35. MINI-GAME HEADING
+============================================================ */
+
+.game-heading {
+    text-align: center;
+}
+
+.game-heading .handwritten-caption {
+    margin-bottom: 10px;
+
+    color: var(--champagne-gold);
+
+    font-size: 0.78rem;
+}
+
+.game-heading h3 {
+    margin: 10px 0 15px;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-serif);
+
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    line-height: 1.5;
+}
+
+
+/* Game instructions */
+
+#game-instructions {
+    max-width: 450px;
+
+    margin: 0 auto;
+
+    color: var(--text-secondary);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.8rem;
+
+    line-height: 1.8;
+}
+
+
+/* ============================================================
+   36. HIDDEN-HEART GAME AREA
+============================================================ */
+
+/*
+   JavaScript will generate five interactive hearts.
+
+   Each heart will have its own position.
+
+   The player must discover all five hearts
+   before the next chapter unlocks.
+*/
+
+.heart-game-area {
+    position: relative;
+
+    width: 100%;
+    min-height: 260px;
+
+    margin: 30px 0;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(216, 186, 133, 0.12);
+
+    border-radius: 4px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(201, 143, 159, 0.07),
+            transparent 70%
+        ),
+        linear-gradient(
+            135deg,
+            rgba(244, 230, 213, 0.015),
+            transparent
+        );
+}
+
+
+/* Sketchbook-style game background */
+
+.heart-game-area::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 15px;
+
+    border: 1px dashed rgba(244, 230, 213, 0.055);
+
+    border-radius: 3px;
+
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   37. INTERACTIVE GAME HEARTS
+============================================================ */
+
+.game-heart {
+    position: absolute;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+
+    border: 1px solid transparent;
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: var(--dusty-rose);
+
+    font-family: var(--font-serif);
+
+    font-size: 20px;
+
+    line-height: 1;
+
+    text-shadow:
+        0 0 8px rgba(240, 185, 199, 0.18);
+
+    transition:
+        transform 300ms ease,
+        opacity 300ms ease,
+        color 300ms ease,
+        filter 300ms ease;
+}
+
+
+/* Hover interaction */
+
+.game-heart:hover {
+    transform: scale(1.25);
+
+    color: var(--soft-blush);
+
+    filter:
+        drop-shadow(
+            0 0 8px rgba(240, 185, 199, 0.35)
+        );
+}
+
+
+/* Keyboard focus */
+
+.game-heart:focus-visible {
+    outline: 2px solid var(--champagne-gold);
+
+    outline-offset: 3px;
+}
+
+
+/* Heart discovered */
+
+.game-heart.is-collected {
+    opacity: 0;
+
+    transform: scale(1.8);
+
+    pointer-events: none;
+}
+
+
+/* Heart discovery sparkle */
+
+.game-heart.is-discovering {
+    animation:
+        heartDiscovery 600ms ease forwards;
+}
+
+
+/* ============================================================
+   38. MINI-GAME PROGRESS
+============================================================ */
+
+.game-progress {
+    margin: 20px 0 0;
+
+    color: var(--champagne-gold);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.85rem;
+
+    text-align: center;
+
+    letter-spacing: 0.04em;
+}
+
+
+/* Completion message */
+
+.game-complete-message {
+    margin: 20px auto 0;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.9rem;
+
+    line-height: 1.9;
+
+    text-align: center;
+
+    text-shadow:
+        0 0 15px rgba(240, 185, 199, 0.15);
+
+    animation:
+        gameCompleteReveal 1.2s ease both;
+}
+
+
+/* ============================================================
+   39. LOCKED NEXT-PAGE BUTTON
+============================================================ */
+
+/*
+   The HTML button starts disabled.
+
+   JavaScript will only unlock it when:
+   collectedHearts === 5
+
+   CSS controls its visual states.
+*/
+
+#letter-next {
+    position: relative;
+
+    min-width: 180px;
+
+    transition:
+        opacity 400ms ease,
+        background 400ms ease,
+        border-color 400ms ease,
+        box-shadow 400ms ease,
+        transform 400ms ease;
+}
+
+
+/* Locked state */
+
+#letter-next.is-locked,
+#letter-next:disabled {
+    opacity: 0.4;
+
+    color: var(--text-muted);
+
+    border-color: rgba(244, 230, 213, 0.12);
+
+    background: rgba(33, 29, 37, 0.4);
+
+    box-shadow: none;
+
+    cursor: not-allowed;
+}
+
+
+/* Unlocked state */
+
+#letter-next:not(:disabled) {
+    opacity: 1;
+
+    color: var(--soft-blush);
+
+    border-color: rgba(240, 185, 199, 0.45);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(201, 143, 159, 0.16),
+            rgba(33, 29, 37, 0.75)
+        );
+
+    box-shadow: var(--glow-pink);
+
+    animation:
+        unlockedButtonGlow 3s ease-in-out infinite;
+}
+
+
+/* ============================================================
+   40. LETTER ANIMATIONS
+============================================================ */
+
+/* Letter paper appears */
+
+@keyframes letterPaperReveal {
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(30px)
+            rotate(-2deg);
+
+        filter: blur(6px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            rotate(-0.35deg);
+
+        filter: blur(0);
+    }
+}
+
+
+/* Paragraphs gently appear */
+
+@keyframes letterParagraphReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+/* Flower gently floats */
+
+@keyframes letterFlowerFloat {
+    0%, 100% {
+        transform:
+            rotate(20deg)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            rotate(25deg)
+            translateY(-5px);
+    }
+}
+
+
+/* Bunny breathing */
+
+@keyframes bunnyBreathe {
+    0%, 100% {
+        opacity: 0.65;
+
+        transform: translateY(0);
+    }
+
+    50% {
+        opacity: 0.95;
+
+        transform: translateY(-2px);
+    }
+}
+
+
+/* Game container appears */
+
+@keyframes gameContainerReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+/* Heart collection animation */
+
+@keyframes heartDiscovery {
+    0% {
+        opacity: 1;
+
+        transform: scale(1);
+
+        filter: brightness(1);
+    }
+
+    45% {
+        opacity: 1;
+
+        transform: scale(1.6);
+
+        filter: brightness(1.5);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform: scale(2);
+
+        filter: brightness(1);
+    }
+}
+
+
+/* Completion message */
+
+@keyframes gameCompleteReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(15px);
+
+        filter: blur(4px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* Unlocked button glow */
+
+@keyframes unlockedButtonGlow {
+    0%, 100% {
+        box-shadow:
+            0 0 12px rgba(240, 185, 199, 0.1);
+    }
+
+    50% {
+        box-shadow:
+            0 0 25px rgba(240, 185, 199, 0.22);
+    }
+}
+
+
+/* ============================================================
+   41. TABLET RESPONSIVENESS
+============================================================ */
+
+@media (max-width: 768px) {
+
+    .birthday-letter {
+        padding: 35px 28px;
+    }
+
+    .letter-content {
+        font-size: 0.88rem;
+
+        line-height: 2;
+    }
+
+    .letter-mini-game {
+        margin-top: 50px;
+    }
+
+    .heart-game-area {
+        min-height: 250px;
+    }
+
+    #letter-next {
+        min-width: 150px;
+    }
+}
+
+
+/* ============================================================
+   42. MOBILE RESPONSIVENESS
+============================================================ */
+
+@media (max-width: 480px) {
+
+    .birthday-letter {
+        padding: 30px 23px;
+
+        transform: none;
+    }
+
+    .letter-content {
+        font-size: 0.8rem;
+
+        line-height: 1.95;
+    }
+
+    .letter-content p {
+        margin-bottom: 20px;
+    }
+
+    .letter-signature {
+        margin-top: 25px !important;
+    }
+
+    .letter-flower {
+        top: 15px;
+        right: 18px;
+
+        font-size: 20px;
+    }
+
+    .letter-animal {
+        right: 12px;
+        bottom: 5px;
+
+        font-size: 8px;
+    }
+
+    .letter-lantern {
+        right: -7px;
+    }
+
+    .letter-mini-game {
+        margin-top: 40px;
+
+        padding: 20px;
+    }
+
+    .game-heading h3 {
+        font-size: 1.3rem;
+    }
+
+    #game-instructions {
+        font-size: 0.75rem;
+    }
+
+    .heart-game-area {
+        min-height: 230px;
+
+        margin: 25px 0;
+    }
+
+    .game-heart {
+        width: 44px;
+        height: 44px;
+
+        font-size: 18px;
+    }
+
+    .game-progress {
+        font-size: 0.78rem;
+    }
+
+    #letter-next {
+        min-width: 0;
+    }
+
+    #letter-next .next-label {
+        font-size: 0.7rem;
+    }
+}
+
+
+/* ============================================================
+   END OF STYLE.CSS - PART 4
+
+   Next:
+   Part 5 - The Love Box & Three Compartments
+============================================================ */
+/* ============================================================
+   BIRTHDAYFORHIM
+   STYLE.CSS - PART 5
+
+   PAGE 03:
+   THE LOVE BOX
+   THREE LITTLE WORLDS
+
+   Made with love by Nada, for Sam.
+============================================================ */
+
+
+/* ============================================================
+   43. LOVE BOX PAGE ATMOSPHERE
+============================================================ */
+
+.page-love-box {
+    position: relative;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 40%,
+            rgba(105, 55, 79, 0.15),
+            transparent 60%
+        ),
+        radial-gradient(
+            ellipse at 85% 80%,
+            rgba(169, 154, 191, 0.045),
+            transparent 50%
+        ),
+        var(--midnight);
+}
+
+
+/* Main page layout */
+
+.love-box-layout {
+    max-width: 1100px;
+}
+
+
+/* ============================================================
+   44. MAIN LOVE BOX SCENE
+============================================================ */
+
+.love-box-scene {
+    position: relative;
+
+    width: 100%;
+    min-height: 300px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+
+/* Soft illumination behind the heart */
+
+.love-box-scene::before {
+    content: "";
+
+    position: absolute;
+
+    width: min(75vw, 650px);
+    height: 450px;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(201, 143, 159, 0.09),
+            rgba(169, 154, 191, 0.025) 50%,
+            transparent 75%
+        );
+
+    filter: blur(35px);
+
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   45. TYPOGRAPHIC HEART-SHAPED GIFT BOX
+============================================================ */
+
+/*
+   Python will generate the actual artwork.
+
+   Thousands of repetitions of:
+
+       you heal me
+
+   will create the heart-shaped silhouette.
+
+   The typography must form the illustration
+   itself, not sit inside a heart outline.
+*/
+
+.ascii-love-box {
+    --ascii-font-size: clamp(3px, 0.68vw, 8px);
+
+    position: relative;
+
+    display: block;
+
+    max-width: 100%;
+
+    margin: 0 auto;
+
+    color: var(--dusty-rose);
+
+    font-family: var(--font-mono);
+
+    font-weight: 400;
+
+    line-height: 1.08;
+
+    letter-spacing: 0;
+
+    white-space: pre;
+
+    text-align: center;
+
+    transform-origin: center;
+
+    filter:
+        drop-shadow(
+            0 0 22px rgba(240, 185, 199, 0.15)
+        );
+
+    transition:
+        transform 1s var(--ease-soft),
+        opacity 700ms ease,
+        filter 700ms ease;
+}
+
+
+/* Artwork color layers */
+
+.ascii-love-box .tone-rose {
+    color: var(--dusty-rose);
+}
+
+.ascii-love-box .tone-blush {
+    color: var(--soft-blush);
+}
+
+.ascii-love-box .tone-cream {
+    color: var(--antique-cream);
+}
+
+.ascii-love-box .tone-gold {
+    color: var(--champagne-gold);
+}
+
+.ascii-love-box .tone-dim {
+    color: var(--rose-dark);
+}
+
+
+/* Subtle dimensional lighting */
+
+.ascii-love-box::before {
+    content: "";
+
+    position: absolute;
+
+    inset: -20px;
+
+    background:
+        radial-gradient(
+            ellipse at 35% 25%,
+            rgba(240, 185, 199, 0.055),
+            transparent 55%
+        );
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+
+/* ============================================================
+   46. INTERACTIVE LOVE BOX BUTTON
+============================================================ */
+
+#open-love-box {
+    position: relative;
+
+    z-index: 3;
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: 0;
+
+    background: transparent;
+
+    cursor: pointer;
+}
+
+
+/* Hover effect */
+
+#open-love-box:hover .ascii-love-box {
+    transform: scale(1.025);
+
+    filter:
+        drop-shadow(
+            0 0 28px rgba(240, 185, 199, 0.24)
+        );
+}
+
+
+/* Keyboard focus */
+
+#open-love-box:focus-visible {
+    outline: 2px solid var(--champagne-gold);
+
+    outline-offset: 8px;
+}
+
+
+/* Instruction beneath the artwork */
+
+.box-instruction {
+    display: block;
+
+    margin-top: 25px;
+
+    color: var(--champagne-gold);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.85rem;
+
+    font-style: italic;
+
+    text-align: center;
+
+    animation:
+        loveBoxInstructionPulse 3s ease-in-out infinite;
+}
+
+
+/* ============================================================
+   47. LOVE BOX OPENING ANIMATION
+============================================================ */
+
+.ascii-love-box.is-opening {
+    animation:
+        loveBoxOpen 1.5s var(--ease-soft) forwards;
+}
+
+
+/* Glow burst during opening */
+
+.love-box-scene.is-opening::after {
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    top: 50%;
+    left: 50%;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(240, 185, 199, 0.24),
+            rgba(216, 186, 133, 0.08) 45%,
+            transparent 75%
+        );
+
+    transform: translate(-50%, -50%);
+
+    pointer-events: none;
+
+    animation:
+        loveBoxLightBurst 1.4s ease-out forwards;
+}
+
+
+/* ============================================================
+   48. LOVE BOX PARTICLES
+============================================================ */
+
+#box-particles {
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 5;
+}
+
+
+/* Particles generated by JavaScript */
+
+.box-sparkle {
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+
+    background: var(--soft-blush);
+
+    box-shadow:
+        0 0 9px rgba(240, 185, 199, 0.6);
+
+    opacity: 0;
+
+    animation:
+        boxSparkleFloat 3s ease-out forwards;
+}
+
+
+/* ============================================================
+   49. THREE COMPARTMENT CONTAINER
+============================================================ */
+
+.love-compartments {
+    position: relative;
+
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    animation:
+        compartmentsReveal 1.2s var(--ease-soft) both;
+}
+
+
+/* ============================================================
+   50. COMPARTMENT MAP
+============================================================ */
+
+.compartment-map {
+    position: relative;
+
+    width: min(100%, 420px);
+    height: 270px;
+
+    margin: 0 auto 40px;
+}
+
+
+/* Hand-drawn outline */
+
+.compartment-map::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 15px 35px;
+
+    border: 1px dashed rgba(201, 143, 159, 0.18);
+
+    border-radius: 48% 48% 45% 45%;
+
+    transform: rotate(-2deg);
+
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   51. HEART-SHAPED COMPARTMENT MARKERS
+============================================================ */
+
+.compartment-heart {
+    position: absolute;
+
+    width: 125px;
+    min-height: 105px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 12px;
+
+    border: 1px solid rgba(240, 185, 199, 0.2);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(201, 143, 159, 0.14),
+            rgba(33, 29, 37, 0.6)
+        );
+
+    transition:
+        transform 350ms ease,
+        box-shadow 350ms ease,
+        border-color 350ms ease,
+        background 350ms ease;
+}
+
+
+/* Small heart symbol */
+
+.compartment-heart > span:first-child {
+    color: var(--soft-blush);
+
+    font-family: var(--font-serif);
+
+    font-size: 32px;
+
+    line-height: 1;
+}
+
+
+/* Compartment labels */
+
+.compartment-label {
+    color: var(--antique-cream);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.68rem;
+
+    line-height: 1.5;
+
+    text-align: center;
+}
+
+
+/* Hover and discovered states */
+
+.compartment-heart:hover,
+.compartment-heart.is-opened {
+    transform: scale(1.08);
+
+    border-color: var(--dusty-rose);
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(201, 143, 159, 0.2),
+            rgba(33, 29, 37, 0.7)
+        );
+
+    box-shadow: var(--glow-pink);
+}
+
+
+/* Top-left compartment */
+
+.compartment-top-left {
+    top: 15px;
+    left: 25px;
+}
+
+
+/* Top-right compartment */
+
+.compartment-top-right {
+    top: 15px;
+    right: 25px;
+}
+
+
+/* Bottom compartment */
+
+.compartment-bottom {
+    bottom: 0;
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+
+/* Preserve centering during hover */
+
+.compartment-bottom:hover,
+.compartment-bottom.is-opened {
+    transform:
+        translateX(-50%)
+        scale(1.08);
+}
+
+
+/* Discovered compartment indicator */
+
+.compartment-heart.is-opened::after {
+    content: "✧";
+
+    position: absolute;
+
+    top: 8px;
+    right: 12px;
+
+    color: var(--champagne-gold);
+
+    font-size: 14px;
+
+    animation:
+        starTwinkle 3s ease-in-out infinite;
+}
+
+
+/* ============================================================
+   52. SHARED COMPARTMENT PANELS
+============================================================ */
+
+.compartment-panel {
+    position: relative;
+
+    width: 100%;
+    min-height: 350px;
+
+    padding: clamp(20px, 4vw, 45px);
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 5px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 20%,
+            rgba(201, 143, 159, 0.045),
+            transparent 70%
+        ),
+        rgba(33, 29, 37, 0.6);
+
+    text-align: center;
+
+    animation:
+        compartmentReveal 800ms var(--ease-soft) both;
+}
+
+
+/* Compartment headings */
+
+.compartment-panel h3 {
+    margin: 0 0 15px;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-serif);
+
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+
+    font-weight: 400;
+
+    font-style: italic;
+}
+
+
+/* Compartment captions */
+
+.compartment-caption {
+    max-width: 500px;
+
+    margin: 0 auto;
+
+    color: var(--text-secondary);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.85rem;
+
+    line-height: 1.8;
+}
+
+
+/* ============================================================
+   53. COMPARTMENT 01 - OUR SEASONS
+============================================================ */
+
+.season-panel {
+    background:
+        radial-gradient(
+            ellipse at 50% 35%,
+            rgba(216, 186, 133, 0.055),
+            transparent 65%
+        ),
+        rgba(33, 29, 37, 0.65);
+}
+
+
+/* ASCII illustration of Sam and Nada */
+
+.ascii-season {
+    --ascii-font-size: clamp(3px, 0.6vw, 7px);
+
+    position: relative;
+
+    z-index: 2;
+
+    margin: 35px auto;
+
+    color: var(--champagne-gold);
+
+    font-family: var(--font-mono);
+
+    line-height: 1.08;
+
+    white-space: pre;
+
+    filter:
+        drop-shadow(
+            0 0 15px rgba(216, 186, 133, 0.1)
+        );
+}
+
+
+/* Tree built from sam and nada */
+
+.ascii-season .season-tree {
+    color: var(--dusty-rose);
+}
+
+.ascii-season .season-branches {
+    color: var(--champagne-gold);
+}
+
+.ascii-season .season-leaves {
+    color: var(--muted-lavender);
+}
+
+.ascii-season .season-characters {
+    color: var(--antique-cream);
+}
+
+
+/* Seasonal particles */
+
+#season-particles {
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 4;
+}
+
+
+/* Falling leaves */
+
+.season-leaf {
+    position: absolute;
+
+    width: 6px;
+    height: 9px;
+
+    border-radius: 70% 20% 60% 30%;
+
+    background: var(--champagne-gold);
+
+    opacity: 0;
+
+    animation:
+        seasonLeafFall
+        var(--leaf-duration, 8s)
+        linear infinite;
+
+    animation-delay:
+        var(--leaf-delay, 0s);
+}
+
+
+/* Alternate leaf colors */
+
+.season-leaf:nth-child(3n) {
+    background: var(--dusty-rose);
+}
+
+.season-leaf:nth-child(5n) {
+    background: var(--muted-lavender);
+}
+
+
+/* ============================================================
+   54. COMPARTMENT 02 - MOON & STARS
+============================================================ */
+
+.moon-panel {
+    background:
+        radial-gradient(
+            ellipse at 50% 25%,
+            rgba(169, 154, 191, 0.09),
+            transparent 65%
+        ),
+        #191722;
+}
+
+
+/* Moon question */
+
+.moon-question {
+    min-height: 65px;
+
+    max-width: 650px;
+
+    margin: 25px auto;
+
+    color: var(--antique-cream);
+
+    font-family: var(--font-handwritten);
+
+    font-size: clamp(0.9rem, 2.5vw, 1.3rem);
+
+    font-style: italic;
+
+    line-height: 1.8;
+
+    text-shadow:
+        0 0 15px rgba(169, 154, 191, 0.12);
+}
+
+
+/* Typewriter cursor */
+
+.moon-question.is-typing::after {
+    content: "|";
+
+    margin-left: 3px;
+
+    color: var(--soft-blush);
+
+    animation:
+        moonCursorBlink 800ms steps(1) infinite;
+}
+
+
+/* ASCII night sky */
+
+.ascii-moon {
+    --ascii-font-size: clamp(3px, 0.6vw, 7px);
+
+    position: relative;
+
+    z-index: 2;
+
+    margin: 35px auto;
+
+    color: var(--muted-lavender);
+
+    font-family: var(--font-mono);
+
+    line-height: 1.08;
+
+    white-space: pre;
+
+    filter:
+        drop-shadow(
+            0 0 18px rgba(169, 154, 191, 0.16)
+        );
+}
+
+
+/* Star colors */
+
+.ascii-moon .moon-star {
+    color: var(--champagne-gold);
+}
+
+.ascii-moon .moon-glow {
+    color: var(--antique-cream);
+}
+
+.ascii-moon .moon-bunny {
+    color: var(--soft-blush);
+}
+
+.ascii-moon .moon-fox {
+    color: var(--dusty-rose);
+}
+
+
+/* Starfall layer */
+
+#starfall-particles {
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 5;
+}
+
+
+/* Shooting stars */
+
+.shooting-star {
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+
+    background: var(--antique-cream);
+
+    box-shadow:
+        0 0 8px rgba(244, 230, 213, 0.8),
+        -15px 0 12px rgba(244, 230, 213, 0.15);
+
+    opacity: 0;
+
+    animation:
+        shootingStarFall
+        var(--star-duration, 2s)
+        ease-out forwards;
+}
+
+
+/* Sparkle explosion particles */
+
+.moon-sparkle {
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+
+    background: var(--champagne-gold);
+
+    box-shadow:
+        0 0 8px rgba(216, 186, 133, 0.6);
+
+    animation:
+        moonSparkleBurst 1.5s ease-out forwards;
+}
+
+
+/* ============================================================
+   55. COMPARTMENT 03 - BLOOM & CAKE
+============================================================ */
+
+.bloom-panel {
+    background:
+        radial-gradient(
+            ellipse at 50% 35%,
+            rgba(201, 143, 159, 0.095),
+            transparent 65%
+        ),
+        rgba(33, 29, 37, 0.7);
+}
+
+
+/* ASCII flower garden */
+
+.ascii-bloom {
+    --ascii-font-size: clamp(3px, 0.6vw, 7px);
+
+    position: relative;
+
+    z-index: 2;
+
+    margin: 35px auto;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-mono);
+
+    line-height: 1.08;
+
+    white-space: pre;
+
+    filter:
+        drop-shadow(
+            0 0 15px rgba(240, 185, 199, 0.15)
+        );
+}
+
+
+/* Garden colors */
+
+.ascii-bloom .bloom-petal {
+    color: var(--soft-blush);
+}
+
+.ascii-bloom .bloom-stem {
+    color: var(--rose-dark);
+}
+
+.ascii-bloom .bloom-center {
+    color: var(--champagne-gold);
+}
+
+
+/* Garden bloom animation */
+
+.ascii-bloom.is-blooming {
+    animation:
+        gardenBloom 3s var(--ease-soft) both;
+}
+
+
+/* Individual flowers */
+
+.ascii-bloom .garden-flower {
+    opacity: 0;
+
+    animation:
+        gardenFlowerBloom 2s ease forwards;
+
+    animation-delay:
+        var(--flower-delay, 0s);
+}
+
+
+/* ============================================================
+   56. BIRTHDAY CAKE
+============================================================ */
+
+.ascii-cake {
+    --ascii-font-size: clamp(3px, 0.6vw, 7px);
+
+    position: relative;
+
+    z-index: 3;
+
+    margin: 35px auto;
+
+    color: var(--antique-cream);
+
+    font-family: var(--font-mono);
+
+    line-height: 1.08;
+
+    white-space: pre;
+
+    filter:
+        drop-shadow(
+            0 0 20px rgba(216, 186, 133, 0.16)
+        );
+}
+
+
+/* Cake reveal */
+
+.ascii-cake.is-revealing {
+    animation:
+        birthdayCakeReveal 2s var(--ease-soft) both;
+}
+
+
+/* Candle flame */
+
+.ascii-cake .candle-flame {
+    color: var(--champagne-gold);
+
+    text-shadow:
+        0 0 8px rgba(216, 186, 133, 0.6);
+
+    animation:
+        candleFlicker 1.2s ease-in-out infinite;
+}
+
+
+/* ============================================================
+   57. FINAL BIRTHDAY MESSAGE
+============================================================ */
+
+.bloom-final-message {
+    margin: 30px auto;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-serif);
+
+    font-size: clamp(1.4rem, 3.5vw, 2.4rem);
+
+    font-style: italic;
+
+    line-height: 1.5;
+
+    text-shadow: var(--glow-pink);
+
+    animation:
+        bloomMessageReveal 2s ease both;
+}
+
+
+/* Celebration particles */
+
+#bloom-particles {
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 5;
+}
+
+
+/* ============================================================
+   58. COMPARTMENT COMPLETION
+============================================================ */
+
+.compartment-progress {
+    margin: 30px 0 0;
+
+    color: var(--champagne-gold);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.8rem;
+
+    text-align: center;
+
+    letter-spacing: 0.04em;
+}
+
+
+/* Locked next button */
+
+#love-box-next:disabled {
+    opacity: 0.4;
+
+    color: var(--text-muted);
+
+    border-color: rgba(244, 230, 213, 0.12);
+
+    background: rgba(33, 29, 37, 0.4);
+
+    cursor: not-allowed;
+}
+
+
+/* Unlocked next button */
+
+#love-box-next:not(:disabled) {
+    opacity: 1;
+
+    color: var(--soft-blush);
+
+    border-color: var(--dusty-rose);
+
+    box-shadow: var(--glow-pink);
+
+    animation:
+        unlockedButtonGlow 3s ease-in-out infinite;
+}
+
+
+/* ============================================================
+   59. LOVE BOX ANIMATION KEYFRAMES
+============================================================ */
+
+@keyframes loveBoxInstructionPulse {
+    0%, 100% {
+        opacity: 0.6;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+
+@keyframes loveBoxOpen {
+    0% {
+        opacity: 1;
+
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+
+        transform: scale(1.08);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform: scale(1.2);
+    }
+}
+
+
+@keyframes loveBoxLightBurst {
+    0% {
+        opacity: 0;
+
+        transform:
+            translate(-50%, -50%)
+            scale(0.3);
+    }
+
+    40% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translate(-50%, -50%)
+            scale(3);
+    }
+}
+
+
+@keyframes boxSparkleFloat {
+    0% {
+        opacity: 0;
+
+        transform: translateY(0);
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform: translateY(-90px);
+    }
+}
+
+
+@keyframes compartmentsReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes compartmentReveal {
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(20px)
+            scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* ============================================================
+   60. SEASON ANIMATIONS
+============================================================ */
+
+@keyframes seasonLeafFall {
+    0% {
+        opacity: 0;
+
+        transform:
+            translateY(-20px)
+            rotate(0deg);
+    }
+
+    15% {
+        opacity: 0.8;
+    }
+
+    85% {
+        opacity: 0.6;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translate(
+                var(--leaf-drift, 60px),
+                400px
+            )
+            rotate(480deg);
+    }
+}
+
+
+/* ============================================================
+   61. MOON ANIMATIONS
+============================================================ */
+
+@keyframes moonCursorBlink {
+    0%, 49% {
+        opacity: 1;
+    }
+
+    50%, 100% {
+        opacity: 0;
+    }
+}
+
+
+@keyframes shootingStarFall {
+    0% {
+        opacity: 0;
+
+        transform:
+            translate(0, 0)
+            rotate(-35deg);
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translate(-180px, 160px)
+            rotate(-35deg);
+    }
+}
+
+
+@keyframes moonSparkleBurst {
+    0% {
+        opacity: 1;
+
+        transform:
+            translate(0, 0)
+            scale(1);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translate(
+                var(--sparkle-x, 70px),
+                var(--sparkle-y, -70px)
+            )
+            scale(0.2);
+    }
+}
+
+
+/* ============================================================
+   62. BLOOM ANIMATIONS
+============================================================ */
+
+@keyframes gardenBloom {
+    from {
+        opacity: 0;
+
+        transform:
+            scale(0.85)
+            translateY(25px);
+
+        filter: blur(6px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            scale(1)
+            translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+@keyframes gardenFlowerBloom {
+    0% {
+        opacity: 0;
+
+        filter: brightness(0.5);
+    }
+
+    60% {
+        opacity: 0.8;
+
+        filter: brightness(1.3);
+    }
+
+    100% {
+        opacity: 1;
+
+        filter: brightness(1);
+    }
+}
+
+
+@keyframes birthdayCakeReveal {
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(30px)
+            scale(0.9);
+
+        filter: blur(7px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+        filter: blur(0);
+    }
+}
+
+
+@keyframes candleFlicker {
+    0%, 100% {
+        opacity: 0.6;
+
+        filter: brightness(0.8);
+    }
+
+    50% {
+        opacity: 1;
+
+        filter: brightness(1.4);
+    }
+}
+
+
+@keyframes bloomMessageReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* ============================================================
+   63. TABLET RESPONSIVENESS
+============================================================ */
+
+@media (max-width: 768px) {
+
+    .ascii-love-box {
+        --ascii-font-size:
+            clamp(2px, 0.75vw, 5px);
+    }
+
+    .ascii-season,
+    .ascii-moon,
+    .ascii-bloom,
+    .ascii-cake {
+        --ascii-font-size:
+            clamp(2px, 0.75vw, 5px);
+    }
+
+    .compartment-map {
+        height: 250px;
+    }
+
+    .compartment-heart {
+        width: 110px;
+
+        min-height: 100px;
+    }
+
+    .compartment-panel {
+        padding: 30px 22px;
+    }
+}
+
+
+/* ============================================================
+   64. MOBILE RESPONSIVENESS
+============================================================ */
+
+@media (max-width: 480px) {
+
+    .love-box-scene {
+        min-height: 250px;
+    }
+
+    .ascii-love-box {
+        --ascii-font-size:
+            clamp(1.7px, 0.8vw, 3.5px);
+    }
+
+    .ascii-season,
+    .ascii-moon,
+    .ascii-bloom,
+    .ascii-cake {
+        --ascii-font-size:
+            clamp(1.7px, 0.8vw, 3.5px);
+    }
+
+    .compartment-map {
+        height: 225px;
+    }
+
+    .compartment-heart {
+        width: 95px;
+
+        min-height: 90px;
+
+        padding: 8px;
+    }
+
+    .compartment-top-left {
+        left: 10px;
+    }
+
+    .compartment-top-right {
+        right: 10px;
+    }
+
+    .compartment-label {
+        font-size: 0.58rem;
+    }
+
+    .compartment-heart > span:first-child {
+        font-size: 27px;
+    }
+
+    .compartment-panel {
+        min-height: 300px;
+
+        padding: 25px 15px;
+    }
+
+    .moon-question {
+        font-size: 0.9rem;
+    }
+
+    .bloom-final-message {
+        font-size: 1.5rem;
+    }
+}
+
+
+/* ============================================================
+   END OF STYLE.CSS - PART 5
+
+   Next:
+   Part 6 - Spotify Soundtrack & Memory Jar
+============================================================ */
+/* ============================================================
+   BIRTHDAYFORHIM
+   STYLE.CSS - PART 6
+
+   PAGE 04: OUR SOUNDTRACK
+   PAGE 05: THE MEMORY JAR
+
+   Made with love by Nada, for Sam.
+============================================================ */
+
+
+/* ============================================================
+   65. SOUNDTRACK PAGE ATMOSPHERE
+============================================================ */
+
+.page-soundtrack {
+    position: relative;
+
+    background:
+        radial-gradient(
+            ellipse at 25% 30%,
+            rgba(169, 154, 191, 0.07),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 80% 75%,
+            rgba(201, 143, 159, 0.055),
+            transparent 50%
+        ),
+        var(--midnight);
+}
+
+
+/* Main soundtrack layout */
+
+.soundtrack-layout {
+    max-width: 1050px;
+}
+
+
+/* ============================================================
+   66. MUSIC JOURNAL
+============================================================ */
+
+.music-journal {
+    position: relative;
+
+    width: 100%;
+    max-width: 800px;
+
+    margin: 0 auto;
+}
+
+
+/* Handwritten introduction */
+
+.music-journal-intro {
+    position: relative;
+
+    margin-bottom: 45px;
+
+    padding: 20px 35px;
+
+    border-left: 1px solid var(--dusty-rose);
+
+    color: var(--text-secondary);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.9rem;
+
+    font-style: italic;
+
+    line-height: 1.9;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(201, 143, 159, 0.045),
+            transparent
+        );
+}
+
+
+/* Decorative music note */
+
+.music-doodle {
+    position: absolute;
+
+    top: -20px;
+    right: 20px;
+
+    color: var(--champagne-gold);
+
+    font-size: 30px;
+
+    transform: rotate(15deg);
+
+    text-shadow:
+        0 0 12px rgba(216, 186, 133, 0.15);
+
+    animation:
+        musicNoteFloat 5s ease-in-out infinite;
+}
+
+
+/* ============================================================
+   67. SPOTIFY PLAYLIST SECTION
+============================================================ */
+
+.spotify-section {
+    position: relative;
+
+    margin-bottom: 55px;
+}
+
+
+/* Spotify heading */
+
+.spotify-section h3 {
+    margin-bottom: 25px;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-serif);
+
+    font-size: 1.5rem;
+
+    font-weight: 400;
+
+    font-style: italic;
+}
+
+
+/* Spotify embed container */
+
+.spotify-embed-container {
+    position: relative;
+
+    width: 100%;
+    min-height: 220px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 8px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(44, 37, 48, 0.85),
+            rgba(23, 20, 25, 0.9)
+        );
+
+    box-shadow:
+        0 15px 50px rgba(0, 0, 0, 0.15),
+        inset 0 0 30px rgba(201, 143, 159, 0.025);
+}
+
+
+/* Spotify iframe */
+
+.spotify-embed-container iframe {
+    display: block;
+
+    width: 100%;
+
+    border: 0;
+
+    border-radius: 8px;
+}
+
+
+/* Placeholder before adding playlist */
+
+.spotify-placeholder {
+    padding: 30px;
+
+    color: var(--text-muted);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.9rem;
+
+    font-style: italic;
+
+    text-align: center;
+}
+
+
+/* Open Spotify button */
+
+.spotify-link {
+    margin-top: 20px;
+
+    color: var(--soft-blush);
+
+    border-color:
+        rgba(240, 185, 199, 0.25);
+}
+
+
+/* ============================================================
+   68. SONG COLLECTION
+============================================================ */
+
+.songs-section {
+    position: relative;
+
+    margin-bottom: 55px;
+}
+
+
+/* Section heading */
+
+.songs-section h3 {
+    margin-bottom: 25px;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-serif);
+
+    font-size: 1.5rem;
+
+    font-weight: 400;
+
+    font-style: italic;
+}
+
+
+/* Song card grid */
+
+.song-list {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* ============================================================
+   69. INDIVIDUAL SONG CARDS
+============================================================ */
+
+/*
+   JavaScript will generate song cards
+   using editable song data.
+
+   Each card can contain:
+   - Album artwork
+   - Song title
+   - Artist
+   - Personal handwritten note
+   - Spotify link
+*/
+
+.song-card {
+    position: relative;
+
+    min-width: 0;
+
+    padding: 20px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 5px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(44, 37, 48, 0.65),
+            rgba(33, 29, 37, 0.65)
+        );
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.1);
+
+    transition:
+        transform 350ms ease,
+        border-color 350ms ease,
+        box-shadow 350ms ease;
+}
+
+
+/* Hover interaction */
+
+.song-card:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--dusty-rose);
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.2),
+        var(--glow-pink);
+}
+
+
+/* Album artwork */
+
+.song-cover {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 1;
+
+    object-fit: cover;
+
+    border-radius: 3px;
+
+    background: var(--graphite-light);
+
+    filter: saturate(0.8);
+
+    transition:
+        filter 350ms ease,
+        transform 350ms ease;
+}
+
+.song-card:hover .song-cover {
+    filter: saturate(1);
+}
+
+
+/* Song title */
+
+.song-title {
+    margin: 15px 0 5px;
+
+    color: var(--antique-cream);
+
+    font-family: var(--font-serif);
+
+    font-size: 1.1rem;
+
+    font-weight: 400;
+
+    line-height: 1.5;
+}
+
+
+/* Artist */
+
+.song-artist {
+    margin: 0;
+
+    color: var(--text-muted);
+
+    font-family: var(--font-serif);
+
+    font-size: 0.8rem;
+}
+
+
+/* Personal handwritten annotation */
+
+.song-note {
+    margin-top: 15px;
+
+    color: var(--dusty-rose);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.78rem;
+
+    font-style: italic;
+
+    line-height: 1.8;
+}
+
+
+/* Optional song link */
+
+.song-link {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    color: var(--champagne-gold);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.72rem;
+
+    text-decoration: none;
+
+    border-bottom:
+        1px solid rgba(216, 186, 133, 0.3);
+
+    transition:
+        color 250ms ease,
+        border-color 250ms ease;
+}
+
+.song-link:hover {
+    color: var(--soft-blush);
+
+    border-color: var(--soft-blush);
+}
+
+
+/* ============================================================
+   70. MEMORY JAR PAGE ATMOSPHERE
+============================================================ */
+
+.page-memory-jar {
+    position: relative;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            rgba(216, 186, 133, 0.075),
+            transparent 60%
+        ),
+        radial-gradient(
+            ellipse at 15% 80%,
+            rgba(201, 143, 159, 0.055),
+            transparent 45%
+        ),
+        var(--midnight);
+}
+
+
+/* Main jar layout */
+
+.jar-layout {
+    max-width: 950px;
+
+    text-align: center;
+}
+
+
+/* ============================================================
+   71. MEMORY JAR SCENE
+============================================================ */
+
+.memory-jar-scene {
+    position: relative;
+
+    width: 100%;
+    max-width: 600px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    margin: 0 auto;
+}
+
+
+/* Soft illumination behind jar */
+
+.memory-jar-scene::before {
+    content: "";
+
+    position: absolute;
+
+    width: min(75vw, 500px);
+    height: 450px;
+
+    top: 45%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(216, 186, 133, 0.09),
+            rgba(201, 143, 159, 0.035) 50%,
+            transparent 75%
+        );
+
+    filter: blur(35px);
+
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   72. INTERACTIVE JAR BUTTON
+============================================================ */
+
+.jar-button {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    min-height: 350px;
+
+    padding: 15px;
+
+    border: 0;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    transition:
+        transform 300ms ease;
+}
+
+
+/* Hover interaction */
+
+.jar-button:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Keyboard focus */
+
+.jar-button:focus-visible {
+    outline: 2px solid var(--champagne-gold);
+
+    outline-offset: 8px;
+}
+
+
+/* Jar shaking state */
+
+.jar-button.is-shaking {
+    animation:
+        jarShake 700ms ease-in-out;
+}
+
+
+/* ============================================================
+   73. ASCII MEMORY JAR
+============================================================ */
+
+/*
+   The jar illustration will be created
+   using typography-based ASCII artwork.
+
+   JavaScript will animate the jar and
+   reveal one folded note per interaction.
+*/
+
+.ascii-jar {
+    --ascii-font-size: clamp(4px, 0.85vw, 10px);
+
+    position: relative;
+
+    display: block;
+
+    max-width: 100%;
+
+    margin: 0 auto;
+
+    color: var(--champagne-gold);
+
+    font-family: var(--font-mono);
+
+    line-height: 1.08;
+
+    white-space: pre;
+
+    text-align: center;
+
+    filter:
+        drop-shadow(
+            0 0 22px rgba(216, 186, 133, 0.12)
+        );
+
+    animation:
+        jarIdle 5s ease-in-out infinite;
+}
+
+
+/* Jar color layers */
+
+.ascii-jar .jar-outline {
+    color: var(--champagne-gold);
+}
+
+.ascii-jar .jar-glass {
+    color: var(--muted-lavender);
+}
+
+.ascii-jar .jar-highlight {
+    color: var(--antique-cream);
+}
+
+.ascii-jar .jar-note {
+    color: var(--dusty-rose);
+}
+
+
+/* ============================================================
+   74. FOLDED NOTES INSIDE JAR
+============================================================ */
+
+.jar-notes-inside {
+    position: absolute;
+
+    inset: 20% 20% 12%;
+
+    overflow: hidden;
+
+    pointer-events: none;
+}
+
+
+/* Individual folded notes */
+
+.folded-jar-note {
+    position: absolute;
+
+    width: 15px;
+    height: 11px;
+
+    border: 1px solid rgba(244, 230, 213, 0.25);
+
+    border-radius: 2px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--antique-cream),
+            var(--dusty-rose)
+        );
+
+    opacity: 0.7;
+
+    transform:
+        rotate(var(--note-rotation, 0deg));
+
+    transition:
+        transform 500ms ease;
+}
+
+
+/* Notes move when jar shakes */
+
+.jar-button.is-shaking .folded-jar-note {
+    animation:
+        foldedNoteShake 650ms ease-in-out;
+}
+
+
+/* ============================================================
+   75. JAR INSTRUCTIONS
+============================================================ */
+
+.jar-instruction {
+    position: relative;
+
+    z-index: 3;
+
+    margin: 15px 0;
+
+    color: var(--dusty-rose);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.9rem;
+
+    font-style: italic;
+
+    animation:
+        jarInstructionPulse 4s ease-in-out infinite;
+}
+
+
+/* Memory counter */
+
+.jar-counter {
+    position: relative;
+
+    z-index: 3;
+
+    margin: 15px 0;
+
+    color: var(--champagne-gold);
+
+    font-family: var(--font-mono);
+
+    font-size: 0.8rem;
+
+    letter-spacing: 0.1em;
+}
+
+
+/* ============================================================
+   76. EMERGING MEMORY NOTE
+============================================================ */
+
+.jar-note-display {
+    position: relative;
+
+    width: 100%;
+    max-width: 500px;
+
+    margin-top: 35px;
+
+    animation:
+        noteEmerge 700ms var(--ease-soft) both;
+}
+
+
+/* ============================================================
+   77. UNFOLDED PAPER NOTE
+============================================================ */
+
+.unfolded-note {
+    position: relative;
+
+    padding: clamp(30px, 5vw, 50px);
+
+    border: 1px solid rgba(216, 186, 133, 0.25);
+
+    background:
+        linear-gradient(
+            145deg,
+            #352d32,
+            #272126
+        );
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.25),
+        inset 0 0 30px rgba(244, 230, 213, 0.025);
+
+    transform: rotate(-1deg);
+}
+
+
+/* Inner paper border */
+
+.unfolded-note::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 10px;
+
+    border: 1px solid rgba(216, 186, 133, 0.08);
+
+    pointer-events: none;
+}
+
+
+/* Decorative corner */
+
+.unfolded-note::after {
+    content: "✧";
+
+    position: absolute;
+
+    top: 15px;
+    right: 20px;
+
+    color: var(--champagne-gold);
+
+    font-size: 18px;
+
+    opacity: 0.6;
+}
+
+
+/* Note number */
+
+.note-number {
+    color: var(--champagne-gold);
+
+    font-family: var(--font-mono);
+
+    font-size: 0.7rem;
+
+    letter-spacing: 0.12em;
+}
+
+
+/* Personal note message */
+
+.jar-note-text {
+    position: relative;
+
+    z-index: 2;
+
+    margin: 25px 0;
+
+    color: var(--antique-cream);
+
+    font-family: var(--font-handwritten);
+
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+
+    font-style: italic;
+
+    line-height: 2;
+
+    text-align: center;
+}
+
+
+/* Fold note button */
+
+.note-close-button {
+    position: relative;
+
+    z-index: 3;
+
+    font-size: 0.75rem;
+
+    color: var(--soft-blush);
+}
+
+
+/* ============================================================
+   78. ALL MEMORIES COLLECTED
+============================================================ */
+
+.jar-complete-message {
+    max-width: 500px;
+
+    margin: 30px auto;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 1rem;
+
+    font-style: italic;
+
+    line-height: 1.9;
+
+    text-align: center;
+
+    text-shadow: var(--glow-pink);
+
+    animation:
+        jarCompleteReveal 1.5s ease both;
+}
+
+
+/* ============================================================
+   79. SOUNDTRACK ANIMATIONS
+============================================================ */
+
+/* Floating musical note */
+
+@keyframes musicNoteFloat {
+    0%, 100% {
+        transform:
+            translateY(0)
+            rotate(15deg);
+    }
+
+    50% {
+        transform:
+            translateY(-8px)
+            rotate(22deg);
+    }
+}
+
+
+/* ============================================================
+   80. MEMORY JAR ANIMATIONS
+============================================================ */
+
+/* Gentle idle movement */
+
+@keyframes jarIdle {
+    0%, 100% {
+        transform: rotate(-1deg);
+    }
+
+    50% {
+        transform: rotate(1deg);
+    }
+}
+
+
+/* Jar shaking */
+
+@keyframes jarShake {
+    0%, 100% {
+        transform: rotate(0);
+    }
+
+    15% {
+        transform: rotate(-8deg);
+    }
+
+    30% {
+        transform: rotate(7deg);
+    }
+
+    45% {
+        transform: rotate(-6deg);
+    }
+
+    60% {
+        transform: rotate(5deg);
+    }
+
+    75% {
+        transform: rotate(-3deg);
+    }
+}
+
+
+/* Folded notes shake */
+
+@keyframes foldedNoteShake {
+    0%, 100% {
+        transform:
+            translate(0, 0)
+            rotate(var(--note-rotation, 0deg));
+    }
+
+    25% {
+        transform:
+            translate(-7px, -8px)
+            rotate(-15deg);
+    }
+
+    50% {
+        transform:
+            translate(8px, -12px)
+            rotate(15deg);
+    }
+
+    75% {
+        transform:
+            translate(-5px, 5px)
+            rotate(-8deg);
+    }
+}
+
+
+/* Note emerges */
+
+@keyframes noteEmerge {
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-35px)
+            scale(0.65)
+            rotate(-8deg);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1)
+            rotate(0);
+    }
+}
+
+
+/* Jar instruction pulses */
+
+@keyframes jarInstructionPulse {
+    0%, 100% {
+        opacity: 0.6;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+
+/* Completion message */
+
+@keyframes jarCompleteReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* ============================================================
+   81. TABLET RESPONSIVENESS
+============================================================ */
+
+@media (max-width: 768px) {
+
+    .song-list {
+        grid-template-columns: 1fr;
+    }
+
+    .music-journal-intro {
+        padding: 20px 25px;
+    }
+
+    .jar-button {
+        min-height: 300px;
+    }
+
+    .ascii-jar {
+        --ascii-font-size:
+            clamp(3px, 0.9vw, 7px);
+    }
+}
+
+
+/* ============================================================
+   82. MOBILE RESPONSIVENESS
+============================================================ */
+
+@media (max-width: 480px) {
+
+    .music-journal-intro {
+        padding: 18px 20px;
+
+        font-size: 0.8rem;
+    }
+
+    .spotify-section h3,
+    .songs-section h3 {
+        font-size: 1.3rem;
+    }
+
+    .song-card {
+        padding: 15px;
+    }
+
+    .song-title {
+        font-size: 1rem;
+    }
+
+    .song-note {
+        font-size: 0.75rem;
+    }
+
+    .jar-button {
+        min-height: 270px;
+    }
+
+    .ascii-jar {
+        --ascii-font-size:
+            clamp(3px, 1vw, 6px);
+    }
+
+    .jar-instruction {
+        font-size: 0.8rem;
+    }
+
+    .jar-counter {
+        font-size: 0.72rem;
+    }
+
+    .unfolded-note {
+        padding: 30px 23px;
+    }
+
+    .jar-note-text {
+        font-size: 1rem;
+
+        line-height: 1.9;
+    }
+}
+
+
+/* ============================================================
+   END OF STYLE.CSS - PART 6
+
+   Next:
+   Part 7 - Voice Note & Closing Page
+============================================================ */
+/* ============================================================
+   BIRTHDAYFORHIM
+   STYLE.CSS - PART 7
+
+   PAGE 06: A VOICE NOTE FOR YOU
+   PAGE 07: THE CLOSING PAGE
+
+   Made with love by Nada, for Sam.
+============================================================ */
+
+
+/* ============================================================
+   83. VOICE NOTE PAGE ATMOSPHERE
+============================================================ */
+
+.page-voice {
+    position: relative;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 35%,
+            rgba(201, 143, 159, 0.085),
+            transparent 60%
+        ),
+        radial-gradient(
+            ellipse at 85% 80%,
+            rgba(216, 186, 133, 0.035),
+            transparent 45%
+        ),
+        var(--midnight);
+}
+
+
+/* Main voice-note layout */
+
+.voice-layout {
+    justify-content: center;
+}
+
+
+/* ============================================================
+   84. VOICE NOTE CARD
+============================================================ */
+
+.voice-note-card {
+    position: relative;
+
+    width: 100%;
+    max-width: 650px;
+
+    padding: clamp(30px, 6vw, 65px);
+
+    border: 1px solid rgba(216, 186, 133, 0.18);
+
+    border-radius: 6px;
+
+    background:
+        radial-gradient(
+            circle at top,
+            rgba(201, 143, 159, 0.09),
+            transparent 65%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(44, 37, 48, 0.8),
+            rgba(33, 29, 37, 0.7)
+        );
+
+    box-shadow:
+        0 20px 80px rgba(0, 0, 0, 0.2),
+        inset 0 0 40px rgba(244, 230, 213, 0.015);
+
+    text-align: center;
+
+    animation:
+        voiceCardReveal 1.2s var(--ease-soft) both;
+}
+
+
+/* Fine inner border */
+
+.voice-note-card::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 12px;
+
+    border: 1px solid rgba(216, 186, 133, 0.07);
+
+    border-radius: 3px;
+
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   85. VOICE NOTE CAPTION
+============================================================ */
+
+.voice-note-caption {
+    position: relative;
+
+    z-index: 2;
+
+    margin: 0 0 30px;
+
+    color: var(--dusty-rose);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.85rem;
+
+    font-style: italic;
+
+    letter-spacing: 0.03em;
+}
+
+
+/* ============================================================
+   86. SMALL ASCII ILLUSTRATION
+============================================================ */
+
+/*
+   Python will generate a delicate ASCII
+   illustration for the voice-note page.
+
+   Suggested artwork:
+   A tiny bouquet, a moon, or two flowers
+   connected by a thin typographic ribbon.
+*/
+
+.ascii-voice {
+    --ascii-font-size: clamp(4px, 0.7vw, 8px);
+
+    position: relative;
+
+    z-index: 2;
+
+    min-height: 100px;
+
+    margin: 0 auto 30px;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-mono);
+
+    line-height: 1.08;
+
+    white-space: pre;
+
+    text-align: center;
+
+    filter:
+        drop-shadow(
+            0 0 15px rgba(240, 185, 199, 0.12)
+        );
+}
+
+
+/* ============================================================
+   87. SOUNDWAVE VISUALIZATION
+============================================================ */
+
+/*
+   JavaScript will generate soundwave bars.
+
+   The bars will animate while the
+   voice recording is playing.
+
+   The animation pauses when audio pauses.
+*/
+
+.voice-waveform {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 4px;
+
+    margin: 30px 0;
+
+    overflow: hidden;
+}
+
+
+/* Individual soundwave bars */
+
+.wave-bar {
+    width: 3px;
+
+    min-height: 5px;
+
+    border-radius: 3px;
+
+    background:
+        linear-gradient(
+            180deg,
+            var(--soft-blush),
+            var(--dusty-rose)
+        );
+
+    transform-origin: center;
+
+    opacity: 0.65;
+}
+
+
+/* Active soundwave */
+
+.voice-waveform.is-playing .wave-bar {
+    animation:
+        waveDance
+        var(--wave-duration, 900ms)
+        ease-in-out infinite alternate;
+
+    animation-delay:
+        var(--wave-delay, 0ms);
+}
+
+
+/* Paused soundwave */
+
+.voice-waveform:not(.is-playing) .wave-bar {
+    animation-play-state: paused;
+}
+
+
+/* ============================================================
+   88. AUDIO PLAYER LAYOUT
+============================================================ */
+
+.voice-player {
+    position: relative;
+
+    z-index: 3;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+    width: 100%;
+}
+
+
+/* ============================================================
+   89. CENTRAL PLAY/PAUSE BUTTON
+============================================================ */
+
+.voice-play-button {
+    flex-shrink: 0;
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+
+    border: 1px solid var(--dusty-rose);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(201, 143, 159, 0.2),
+            rgba(201, 143, 159, 0.07)
+        );
+
+    color: var(--soft-blush);
+
+    font-size: 1.3rem;
+
+    box-shadow: var(--glow-pink);
+
+    transition:
+        transform 300ms ease,
+        background 300ms ease,
+        box-shadow 300ms ease;
+}
+
+
+/* Hover interaction */
+
+.voice-play-button:hover {
+    transform: scale(1.08);
+
+    background:
+        rgba(201, 143, 159, 0.2);
+
+    box-shadow:
+        0 0 30px rgba(240, 185, 199, 0.25);
+}
+
+
+/* Playing state */
+
+.voice-play-button.is-playing {
+    animation:
+        voiceButtonPulse 3s ease-in-out infinite;
+}
+
+
+/* Play/pause icon */
+
+#voice-play-icon {
+    display: inline-block;
+
+    line-height: 1;
+
+    transform: translateX(1px);
+}
+
+
+/* ============================================================
+   90. AUDIO PROGRESS AREA
+============================================================ */
+
+.voice-progress-area {
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+/* Audio progress slider */
+
+.voice-progress {
+    display: block;
+
+    width: 100%;
+    height: 5px;
+
+    margin: 0;
+
+    border-radius: 10px;
+
+    background: var(--graphite-light);
+
+    accent-color: var(--dusty-rose);
+
+    cursor: pointer;
+}
+
+
+/* WebKit slider track */
+
+.voice-progress::-webkit-slider-runnable-track {
+    height: 5px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--dusty-rose),
+            var(--graphite-light)
+        );
+}
+
+
+/* WebKit slider thumb */
+
+.voice-progress::-webkit-slider-thumb {
+    cursor: pointer;
+}
+
+
+/* Firefox slider progress */
+
+.voice-progress::-moz-range-progress {
+    height: 5px;
+
+    border-radius: 10px;
+
+    background: var(--dusty-rose);
+}
+
+
+/* ============================================================
+   91. AUDIO TIME DISPLAY
+============================================================ */
+
+.voice-time-display {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 12px;
+
+    color: var(--text-muted);
+
+    font-family: var(--font-mono);
+
+    font-size: 0.7rem;
+
+    letter-spacing: 0.05em;
+}
+
+
+/* ============================================================
+   92. VOICE NOTE FOOTNOTE
+============================================================ */
+
+.voice-footnote {
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: 30px;
+
+    color: var(--text-muted);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.8rem;
+
+    font-style: italic;
+
+    line-height: 1.8;
+}
+
+
+/* ============================================================
+   93. CLOSING PAGE ATMOSPHERE
+============================================================ */
+
+.page-closing {
+    position: relative;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 30%,
+            rgba(86, 71, 110, 0.16),
+            transparent 60%
+        ),
+        radial-gradient(
+            ellipse at 15% 85%,
+            rgba(201, 143, 159, 0.05),
+            transparent 45%
+        ),
+        #100f16;
+}
+
+
+/* Closing layout */
+
+.closing-layout {
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* ============================================================
+   94. CLOSING NIGHT SKY
+============================================================ */
+
+.closing-stars {
+    position: absolute;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+
+/* Individual closing stars */
+
+.closing-star {
+    position: absolute;
+
+    width: 2px;
+    height: 2px;
+
+    border-radius: 50%;
+
+    background: var(--antique-cream);
+
+    box-shadow:
+        0 0 8px rgba(244, 230, 213, 0.55);
+
+    opacity: 0.5;
+
+    animation:
+        closingStarTwinkle
+        var(--star-twinkle-duration, 5s)
+        ease-in-out infinite;
+
+    animation-delay:
+        var(--star-twinkle-delay, 0s);
+}
+
+
+/* ============================================================
+   95. CLOSING CRESCENT MOON
+============================================================ */
+
+.closing-moon {
+    position: absolute;
+
+    top: 12%;
+    right: 18%;
+
+    z-index: 2;
+
+    color: var(--champagne-gold);
+
+    font-family: var(--font-serif);
+
+    font-size: clamp(50px, 8vw, 100px);
+
+    line-height: 1;
+
+    opacity: 0.65;
+
+    text-shadow: var(--glow-gold);
+
+    animation:
+        moonFloat 8s ease-in-out infinite;
+}
+
+
+/* ============================================================
+   96. CLOSING LANTERN
+============================================================ */
+
+.closing-lantern {
+    position: absolute;
+
+    bottom: 20%;
+    left: 15%;
+
+    z-index: 3;
+}
+
+
+/* Soft lantern glow */
+
+.closing-lantern::after {
+    content: "";
+
+    position: absolute;
+
+    width: 130px;
+    height: 130px;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(216, 186, 133, 0.1),
+            transparent 70%
+        );
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+
+/* ============================================================
+   97. CLOSING MESSAGE CONTAINER
+============================================================ */
+
+.closing-message-container {
+    position: relative;
+
+    z-index: 4;
+
+    width: 100%;
+    max-width: 750px;
+
+    margin: 0 auto;
+}
+
+
+/* Small opening line */
+
+.closing-eyebrow {
+    margin-bottom: 35px;
+
+    color: var(--dusty-rose);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.9rem;
+
+    font-style: italic;
+
+    line-height: 1.8;
+
+    animation:
+        closingEyebrowReveal 2s ease both;
+}
+
+
+/* ============================================================
+   98. FINAL MESSAGE
+============================================================ */
+
+/*
+   Preserve this exact wording:
+
+   thank you for being here,
+   and complate me.
+
+   JavaScript will reveal the text slowly.
+*/
+
+.closing-message {
+    margin: 0;
+
+    color: var(--antique-cream);
+
+    font-family: var(--font-serif);
+
+    font-size: clamp(2rem, 5vw, 4rem);
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    line-height: 1.5;
+
+    letter-spacing: 0.01em;
+
+    text-shadow:
+        0 0 30px rgba(240, 185, 199, 0.12);
+}
+
+
+/* Reveal animation */
+
+.closing-message.is-revealing {
+    animation:
+        closingReveal 2.5s var(--ease-soft) both;
+}
+
+
+/* ============================================================
+   99. CLOSING SIGNATURE
+============================================================ */
+
+.closing-signature {
+    margin-top: 45px;
+
+    color: var(--soft-blush);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 1.1rem;
+
+    font-style: italic;
+
+    line-height: 2;
+
+    text-shadow:
+        0 0 12px rgba(240, 185, 199, 0.12);
+
+    animation:
+        closingSignatureReveal 2s ease both;
+
+    animation-delay: 1s;
+}
+
+
+/* ============================================================
+   100. CLOSING FOOTER
+============================================================ */
+
+.closing-footer {
+    position: absolute;
+
+    bottom: 115px;
+
+    z-index: 3;
+
+    color: var(--text-muted);
+
+    font-family: var(--font-handwritten);
+
+    font-size: 0.7rem;
+
+    line-height: 1.8;
+
+    text-align: center;
+}
+
+
+/* Final handwritten note */
+
+.closing-end {
+    color: var(--dusty-rose);
+
+    font-style: italic;
+}
+
+
+/* ============================================================
+   101. CLOSING NAVIGATION
+============================================================ */
+
+.closing-navigation {
+    position: absolute;
+
+    bottom: 25px;
+
+    left: var(--page-padding);
+    right: var(--page-padding);
+
+    width: auto;
+    max-width: none;
+
+    padding-top: 0;
+}
+
+
+/* Restart button */
+
+#restart-story {
+    color: var(--soft-blush);
+
+    border-color:
+        rgba(240, 185, 199, 0.3);
+}
+
+
+/* ============================================================
+   102. VOICE NOTE ANIMATIONS
+============================================================ */
+
+/* Voice card appears */
+
+@keyframes voiceCardReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(25px);
+
+        filter: blur(6px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* Soundwave movement */
+
+@keyframes waveDance {
+    from {
+        transform: scaleY(0.35);
+
+        opacity: 0.5;
+    }
+
+    to {
+        transform: scaleY(1.2);
+
+        opacity: 1;
+    }
+}
+
+
+/* Play button glow */
+
+@keyframes voiceButtonPulse {
+    0%, 100% {
+        box-shadow:
+            0 0 15px rgba(240, 185, 199, 0.12);
+    }
+
+    50% {
+        box-shadow:
+            0 0 30px rgba(240, 185, 199, 0.25);
+    }
+}
+
+
+/* ============================================================
+   103. CLOSING ANIMATIONS
+============================================================ */
+
+/* Stars gently twinkle */
+
+@keyframes closingStarTwinkle {
+    0%, 100% {
+        opacity: 0.2;
+
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 0.9;
+
+        transform: scale(1.2);
+    }
+}
+
+
+/* Floating moon */
+
+@keyframes moonFloat {
+    0%, 100% {
+        transform:
+            translateY(0)
+            rotate(-5deg);
+    }
+
+    50% {
+        transform:
+            translateY(-12px)
+            rotate(3deg);
+    }
+}
+
+
+/* Small introductory line */
+
+@keyframes closingEyebrowReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+/* Main closing message */
+
+@keyframes closingReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+
+        filter: blur(7px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* Signature appears */
+
+@keyframes closingSignatureReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+/* ============================================================
+   104. TABLET RESPONSIVENESS
+============================================================ */
+
+@media (max-width: 768px) {
+
+    .voice-note-card {
+        padding: 40px 30px;
+    }
+
+    .voice-player {
+        gap: 18px;
+    }
+
+    .closing-moon {
+        right: 12%;
+    }
+
+    .closing-lantern {
+        left: 10%;
+    }
+
+    .closing-message {
+        font-size: clamp(2rem, 6vw, 3rem);
+    }
+}
+
+
+/* ============================================================
+   105. MOBILE RESPONSIVENESS
+============================================================ */
+
+@media (max-width: 480px) {
+
+    .voice-note-card {
+        padding: 30px 22px;
+    }
+
+    .voice-note-caption {
+        font-size: 0.75rem;
+    }
+
+    .voice-waveform {
+        height: 65px;
+
+        gap: 3px;
+    }
+
+    .voice-player {
+        gap: 15px;
+    }
+
+    .voice-play-button {
+        width: 55px;
+        height: 55px;
+
+        font-size: 1.1rem;
+    }
+
+    .voice-time-display {
+        font-size: 0.65rem;
+    }
+
+    .voice-footnote {
+        font-size: 0.72rem;
+    }
+
+    .closing-moon {
+        top: 13%;
+        right: 10%;
+
+        font-size: 60px;
+    }
+
+    .closing-lantern {
+        left: 8%;
+        bottom: 23%;
+    }
+
+    .closing-message {
+        font-size: clamp(1.8rem, 8vw, 2.8rem);
+
+        line-height: 1.55;
+    }
+
+    .closing-eyebrow {
+        font-size: 0.78rem;
+    }
+
+    .closing-signature {
+        margin-top: 35px;
+
+        font-size: 0.95rem;
+    }
+
+    .closing-footer {
+        bottom: 130px;
+
+        font-size: 0.62rem;
+    }
+
+    .closing-navigation {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 12px;
+    }
+}
+
+
+/* ============================================================
+   END OF STYLE.CSS - PART 7
+
+   Next:
+   Part 8 - Final Animations,
+   Responsive Refinements & Accessibility
+============================================================ */
+/* ============================================================
+   BIRTHDAYFORHIM
+   STYLE.CSS - PART 8
+
+   FINAL VISUAL SYSTEM
+   PAGE TRANSITIONS
+   RESPONSIVENESS
+   ACCESSIBILITY
+
+   Made with love by Nada, for Sam.
+============================================================ */
+
+
+/* ============================================================
+   106. GLOBAL PAGE TRANSITIONS
+============================================================ */
+
+/*
+   JavaScript will control page visibility.
+
+   Only one book page should be active
+   at a time.
+
+   These classes provide the transition
+   animations between chapters.
+*/
+
+.book-page.is-entering {
+    animation:
+        pageEnter 850ms var(--ease-page) both;
+}
+
+.book-page.is-leaving {
+    animation:
+        pageLeave 650ms var(--ease-page) both;
+}
+
+
+/* Page entering */
+
+@keyframes pageEnter {
+    from {
+        opacity: 0;
+
+        transform:
+            rotateY(-8deg)
+            translateX(35px);
+
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            rotateY(0)
+            translateX(0);
+
+        filter: blur(0);
+    }
+}
+
+
+/* Page leaving */
+
+@keyframes pageLeave {
+    from {
+        opacity: 1;
+
+        transform:
+            translateX(0)
+            rotateY(0);
+    }
+
+    to {
+        opacity: 0;
+
+        transform:
+            translateX(-45px)
+            rotateY(8deg);
+    }
+}
+
+
+/* ============================================================
+   107. GLOBAL STAR ANIMATION
+============================================================ */
+
+@keyframes starTwinkle {
+    0%, 100% {
+        opacity: 0.25;
+
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 0.9;
+
+        transform: scale(1.2);
+    }
+}
+
+
+/* ============================================================
+   108. FLOATING FIREFLIES
+============================================================ */
+
+@keyframes fireflyFloat {
+    0%, 100% {
+        transform: translate(0, 0);
+
+        opacity: 0.2;
+    }
+
+    25% {
+        transform: translate(12px, -20px);
+
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: translate(-8px, -35px);
+
+        opacity: 0.5;
+    }
+
+    75% {
+        transform: translate(18px, -12px);
+
+        opacity: 0.9;
+    }
+}
+
+
+/* ============================================================
+   109. ROMANTIC PARTICLE ANIMATION
+============================================================ */
+
+@keyframes particleRise {
+    0% {
+        opacity: 0;
+
+        transform:
+            translateY(15px)
+            scale(0.5);
+    }
+
+    25% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translateY(-80px)
+            scale(0.2);
+    }
+}
+
+
+/* ============================================================
+   110. LANTERN ANIMATIONS
+============================================================ */
+
+/* Gentle lantern sway */
+
+@keyframes lanternSway {
+    0%, 100% {
+        transform: rotate(-3deg);
+    }
+
+    50% {
+        transform: rotate(3deg);
+    }
+}
+
+
+/* Warm flickering light */
+
+@keyframes lanternFlicker {
+    0%, 100% {
+        opacity: 0.5;
+
+        transform: scale(0.9);
+    }
+
+    50% {
+        opacity: 1;
+
+        transform: scale(1.2);
+    }
+}
+
+
+/* ============================================================
+   111. SHARED SOFT REVEAL
+============================================================ */
+
+@keyframes softReveal {
+    from {
+        opacity: 0;
+
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+/* ============================================================
+   112. GENTLE PULSE
+============================================================ */
+
+@keyframes gentlePulse {
+    0%, 100% {
+        opacity: 0.6;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+
+/* ============================================================
+   113. INTERACTIVE BUTTON REFINEMENTS
+============================================================ */
+
+.romantic-button,
+.page-next,
+.page-back,
+.audio-toggle,
+.voice-play-button,
+.compartment-heart,
+.jar-button,
+.game-heart {
+    touch-action: manipulation;
+}
+
+
+/* Ensure disabled buttons cannot be clicked */
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+
+/* Visible keyboard focus */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--champagne-gold);
+
+    outline-offset: 4px;
+}
+
+
+/* ============================================================
+   114. RESPONSIVE ASCII ART PROTECTION
+============================================================ */
+
+/*
+   ASCII artwork is generated by Python.
+
+   Its dimensions will vary depending on
+   the number of characters used.
+
+   JavaScript will calculate the final
+   font size based on artwork dimensions.
+
+   CSS provides additional safeguards.
+*/
+
+.ascii-art {
+    max-width: 100%;
+
+    font-variant-ligatures: none;
+
+    font-feature-settings: "liga" 0;
+
+    tab-size: 4;
+}
+
+
+/* Prevent artwork from stretching */
+
+.ascii-envelope,
+.ascii-sakura,
+.ascii-love-box,
+.ascii-season,
+.ascii-moon,
+.ascii-bloom,
+.ascii-cake,
+.ascii-jar,
+.ascii-voice {
+    font-family: var(--font-mono);
+
+    font-weight: 400;
+
+    letter-spacing: 0;
+
+    white-space: pre;
+
+    transform-origin: center;
+}
+
+
+/* ============================================================
+   115. RESPONSIVE BOOK LAYOUT
+============================================================ */
+
+@media (max-width: 768px) {
+
+    :root {
+        --page-padding: 25px;
+    }
+
+    .page-inner {
+        padding-top: 90px;
+        padding-bottom: 105px;
+    }
+
+    .book-page::before {
+        inset: 7px;
+    }
+
+    .chapter-heading {
+        margin-bottom: 30px;
+    }
+
+    .chapter-heading h2 {
+        font-size: clamp(2rem, 7vw, 3rem);
+    }
+
+    .page-navigation {
+        gap: 10px;
+    }
+
+    .page-back,
+    .page-next {
+        padding: 11px 14px;
+
+        font-size: 0.72rem;
+    }
+
+    .book-progress {
+        right: 20px;
+        bottom: 18px;
+    }
+}
+
+
+/* ============================================================
+   116. MOBILE BOOK LAYOUT
+============================================================ */
+
+@media (max-width: 480px) {
+
+    :root {
+        --page-padding: 19px;
+    }
+
+    .page-inner {
+        padding-top: 85px;
+        padding-bottom: 115px;
+    }
+
+    .global-audio-controls {
+        top: 17px;
+        right: 18px;
+    }
+
+    .audio-toggle {
+        padding: 7px 10px;
+    }
+
+    .audio-toggle-label {
+        font-size: 0.65rem;
+    }
+
+    .page-navigation {
+        gap: 10px;
+    }
+
+    .page-back,
+    .page-next {
+        min-height: 44px;
+
+        padding: 10px 12px;
+
+        font-size: 0.7rem;
+    }
+
+    .book-progress {
+        right: 17px;
+        bottom: 15px;
+
+        font-size: 0.6rem;
+    }
+}
+
+
+/* ============================================================
+   117. VERY SMALL MOBILE SCREENS
+============================================================ */
+
+@media (max-width: 360px) {
+
+    :root {
+        --page-padding: 15px;
+    }
+
+    .chapter-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .chapter-subtitle {
+        font-size: 0.72rem;
+    }
+
+    .page-navigation {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .page-back,
+    .page-next {
+        font-size: 0.68rem;
+    }
+
+    .compartment-heart {
+        width: 85px;
+
+        min-height: 85px;
+    }
+
+    .compartment-label {
+        font-size: 0.55rem;
+    }
+
+    .voice-note-card {
+        padding: 25px 18px;
+    }
+}
+
+
+/* ============================================================
+   118. LARGE DESKTOP REFINEMENTS
+============================================================ */
+
+@media (min-width: 1400px) {
+
+    .page-inner {
+        padding-top: 110px;
+    }
+
+    .chapter-heading h2 {
+        font-size: 4rem;
+    }
+
+    .envelope-scene {
+        max-width: 950px;
+    }
+
+    .love-box-scene {
+        min-height: 350px;
+    }
+}
+
+
+/* ============================================================
+   119. REDUCED MOTION ACCESSIBILITY
+============================================================ */
+
+/*
+   Some visitors prefer reduced animation.
+
+   This setting respects their system
+   accessibility preferences.
+
+   JavaScript should also avoid generating
+   continuous particles when reduced
+   motion is requested.
+*/
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+    }
+}
+
+
+/* ============================================================
+   120. HIGH-CONTRAST REFINEMENTS
+============================================================ */
+
+@media (prefers-contrast: more) {
+
+    :root {
+        --text-primary: #fff5e9;
+        --text-secondary: #e8d9d9;
+        --text-muted: #c7b8c1;
+
+        --border-soft:
+            rgba(240, 185, 199, 0.4);
+    }
+
+    .book-page::before {
+        border-color:
+            rgba(216, 186, 133, 0.25);
+    }
+
+    .page-back,
+    .page-next,
+    .romantic-button {
+        border-width: 2px;
+    }
+}
+
+
+/* ============================================================
+   121. FINAL VISUAL REFINEMENTS
+============================================================ */
+
+/* Prevent accidental text selection on controls */
+
+button {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+
+/* Smooth image rendering */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Avoid oversized embedded content */
+
+iframe {
+    max-width: 100%;
+}
+
+
+/* Improve long handwritten messages */
+
+.letter-content,
+.jar-note-text,
+.song-note,
+.compartment-caption {
+    overflow-wrap: break-word;
+}
+
+
+/* Preserve readable line lengths */
+
+.letter-content {
+    max-width: 100%;
+}
+
+
+/* Keep audio controls above decorative layers */
+
+.global-audio-controls,
+.book-progress {
+    z-index: 100;
+}
+
+/* BIRTHDAYFORHIM - MEMORY JAR */
+
+.jar-button {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 320px;
+    padding: 15px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    transform-origin: center;
+}
+
+.jar-button:disabled {
+    cursor: default;
+}
+
+.memory-jar-image {
+    display: block;
+    width: min(75vw, 330px);
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+    filter: drop-shadow(0 0 25px rgba(240,185,199,.2));
+}
+
+.jar-notes-inside {
+    position: absolute;
+    inset: 20% 25% 15%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.folded-jar-note {
+    position: absolute;
+    width: 15px;
+    height: 11px;
+    border: 1px solid rgba(244,230,213,.3);
+    border-radius: 2px;
+    background: linear-gradient(135deg, #f4e6d5, #c98f9f);
+    opacity: .8;
+    transform: rotate(var(--note-rotation, 0deg));
+}
+
+.jar-button.is-shaking {
+    animation: memoryJarShake 700ms ease-in-out;
+}
+
+.jar-button.is-shaking .folded-jar-note {
+    animation: foldedNoteShake 650ms ease-in-out;
+}
+
+.unfolded-note.is-unfolding {
+    animation: memoryNoteUnfold 550ms ease-out both;
+}
+
+@keyframes memoryJarShake {
+    0%, 100% { transform: rotate(0); }
+    15% { transform: rotate(-8deg); }
+    30% { transform: rotate(7deg); }
+    45% { transform: rotate(-6deg); }
+    60% { transform: rotate(5deg); }
+    75% { transform: rotate(-3deg); }
+}
+
+@keyframes memoryNoteUnfold {
+    from {
+        opacity: 0;
+        transform: translateY(-25px) scale(.7) rotate(-5deg);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1) rotate(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .jar-button {
+        min-height: 270px;
+    }
+
+    .memory-jar-image {
+        width: min(80vw, 260px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .jar-button.is-shaking,
+    .jar-button.is-shaking .folded-jar-note,
+    .unfolded-note.is-unfolding {
+        animation: none !important;
+    }
+}
+/* CLOSING PAGE REFINEMENTS */
+
+.closing-message {
+    min-height: 2.5em;
+}
+
+.closing-message.is-revealing {
+    will-change: opacity, transform;
+}
+
+.closing-particles {
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .closing-message.is-revealing {
+        animation: none !important;
+    }
+}
+/* Fix memory jar alignment */
+#page-memory-jar .jar-layout {
+    width: 100%;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#page-memory-jar .memory-jar-scene {
+    width: 100%;
+    max-width: 600px;
+    margin-inline: auto;
+    align-items: center;
+}
+
+#page-memory-jar .jar-button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#page-memory-jar .memory-jar-image {
+    display: block;
+    margin-inline: auto;
+}
+/* ============================================================
+   END OF STYLE.CSS
+
+   BIRTHDAYFORHIM
+   COMPLETE VISUAL FOUNDATION
+
+   Seven Chapters:
+
+   01. The Typographic Envelope
+   02. The Birthday Letter
+   03. The Love Box
+   04. Our Soundtrack
+   05. The Memory Jar
+   06. A Voice Note
+   07. The Closing Page
+
+   Next Development Stage:
+   JavaScript Interaction Engine
+
+   Made with love by Nada, for Sam.
+============================================================ */
