@@ -1,0 +1,4695 @@
+{
+  "name": "sakura_bouquet",
+  "width": 120,
+  "height": 62,
+  "palette": {
+    "rose": "#c98f9f",
+    "blush": "#f0b9c7",
+    "cream": "#f4e6d5",
+    "lavender": "#a99abf",
+    "gold": "#d8ba85",
+    "dim": "#895e70"
+  },
+  "rows": [
+    [
+      {
+        "text": "                                                        ",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "blush"
+      },
+      {
+        "text": "                                                         ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                        ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "                                                          ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                       ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "                                                         ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                       ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "                                                        ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                       ",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "                                                        ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                 u i l ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yo",
+        "color": "blush"
+      },
+      {
+        "text": " i lov                                                  ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                i love",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "yo",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "love you             ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "            love you i",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "blush"
+      },
+      {
+        "text": "l ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "love you i l           ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "k",
+        "color": "lavender"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "a",
+        "color": "lavender"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "                               ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                             ",
+        "color": "rose"
+      },
+      {
+        "text": "ci",
+        "color": "lavender"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "t",
+        "color": "lavender"
+      },
+      {
+        "text": "lov",
+        "color": "blush"
+      },
+      {
+        "text": "amu",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "     ve you i loveoye",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "you i love       ",
+        "color": "rose"
+      },
+      {
+        "text": "euu",
+        "color": "lavender"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "a",
+        "color": "lavender"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "ni",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "uu",
+        "color": "lavender"
+      },
+      {
+        "text": "                          ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                          ",
+        "color": "rose"
+      },
+      {
+        "text": "ku",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "c",
+        "color": "lavender"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yo",
+        "color": "blush"
+      },
+      {
+        "text": "         you i love",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "iu",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i love yo          ",
+        "color": "rose"
+      },
+      {
+        "text": "ove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      },
+      {
+        "text": "ka",
+        "color": "lavender"
+      },
+      {
+        "text": "                         ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                       ",
+        "color": "rose"
+      },
+      {
+        "text": "h",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "a",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "          i love you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "lollove you i         ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "hcc",
+        "color": "lavender"
+      },
+      {
+        "text": "                     ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                     ",
+        "color": "rose"
+      },
+      {
+        "text": "iic",
+        "color": "lavender"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lov",
+        "color": "blush"
+      },
+      {
+        "text": "         ove you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "love",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "yeyyou i l          ",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "idd",
+        "color": "lavender"
+      },
+      {
+        "text": "                   ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                     ",
+        "color": "rose"
+      },
+      {
+        "text": "d",
+        "color": "lavender"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "          you i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "lov",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "gold"
+      },
+      {
+        "text": "u",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "uuii love          ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yo",
+        "color": "blush"
+      },
+      {
+        "text": "          ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "                  ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                  ",
+        "color": "rose"
+      },
+      {
+        "text": "be",
+        "color": "lavender"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "            i love",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "liloove        ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "ilove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "be",
+        "color": "lavender"
+      },
+      {
+        "text": "                 ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                 ",
+        "color": "rose"
+      },
+      {
+        "text": "eb",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "ove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "ove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "      ve",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "lov",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "blush"
+      },
+      {
+        "text": "veeyyo     ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "ilove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "ii",
+        "color": "lavender"
+      },
+      {
+        "text": "               ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                ",
+        "color": "rose"
+      },
+      {
+        "text": "li",
+        "color": "lavender"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "ioloi",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lveeyou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "blush"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "u",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "love",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "e",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "youui      ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "loveoveeyou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lov",
+        "color": "blush"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "lavender"
+      },
+      {
+        "text": "               ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lovelyoeyou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "e",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "u i lo      ",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lovelyouuouui",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "      ",
+        "color": "rose"
+      },
+      {
+        "text": "hh",
+        "color": "lavender"
+      },
+      {
+        "text": "             ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "              ",
+        "color": "rose"
+      },
+      {
+        "text": "c",
+        "color": "lavender"
+      },
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "youuiiuiilove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "u",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "i love y     ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "youuiilollove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "ci",
+        "color": "lavender"
+      },
+      {
+        "text": "            ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "             ",
+        "color": "rose"
+      },
+      {
+        "text": "ic",
+        "color": "lavender"
+      },
+      {
+        "text": "      ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iilovevve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "blush"
+      },
+      {
+        "text": "ove you       ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iiloveeye",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "                       ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "             ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "lavender"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "loveeyouoou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "blush"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "e you i l      ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lov",
+        "color": "blush"
+      },
+      {
+        "text": "love",
+        "color": "gold"
+      },
+      {
+        "text": "uuuu",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lov",
+        "color": "blush"
+      },
+      {
+        "text": "          ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "lavender"
+      },
+      {
+        "text": "           ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "           ",
+        "color": "rose"
+      },
+      {
+        "text": "mo",
+        "color": "lavender"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lovee",
+        "color": "blush"
+      },
+      {
+        "text": "love",
+        "color": "gold"
+      },
+      {
+        "text": "iiii",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yo",
+        "color": "blush"
+      },
+      {
+        "text": "ou i love         ",
+        "color": "rose"
+      },
+      {
+        "text": "loveeyouuiililoove",
+        "color": "blush"
+      },
+      {
+        "text": "             ",
+        "color": "rose"
+      },
+      {
+        "text": "a",
+        "color": "lavender"
+      },
+      {
+        "text": "          ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "           ",
+        "color": "rose"
+      },
+      {
+        "text": "a",
+        "color": "lavender"
+      },
+      {
+        "text": "            ",
+        "color": "rose"
+      },
+      {
+        "text": "oveeyouuiilovovee",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": " i love yo         ",
+        "color": "rose"
+      },
+      {
+        "text": "eeyouuiilovvveeyy",
+        "color": "blush"
+      },
+      {
+        "text": "              ",
+        "color": "rose"
+      },
+      {
+        "text": "a",
+        "color": "lavender"
+      },
+      {
+        "text": "          ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                         ",
+        "color": "rose"
+      },
+      {
+        "text": "youuiiloveeeeyouu",
+        "color": "blush"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "  ve you i    ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "  ",
+        "color": "rose"
+      },
+      {
+        "text": "ouiiloveeeeyou",
+        "color": "blush"
+      },
+      {
+        "text": "                 ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "lavender"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "ii",
+        "color": "lavender"
+      },
+      {
+        "text": "                ",
+        "color": "rose"
+      },
+      {
+        "text": "iloveeyooouui",
+        "color": "blush"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "  ",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "blush"
+      },
+      {
+        "text": "     ou i lo    ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "loveeyouu",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "blush"
+      },
+      {
+        "text": "                ",
+        "color": "rose"
+      },
+      {
+        "text": "t",
+        "color": "lavender"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "t",
+        "color": "lavender"
+      },
+      {
+        "text": "                ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "youuii",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yo",
+        "color": "blush"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "blush"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": "      ov     ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "youuii",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "                          ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                         ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iillove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yo",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "          ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "              ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iiloove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "                 ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "lavender"
+      },
+      {
+        "text": "       ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "lavender"
+      },
+      {
+        "text": "                ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lovee",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iu",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lov",
+        "color": "blush"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "              ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lovee",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "                ",
+        "color": "rose"
+      },
+      {
+        "text": "ma",
+        "color": "lavender"
+      },
+      {
+        "text": "      ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "mm",
+        "color": "lavender"
+      },
+      {
+        "text": "               ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yyou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lovlove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "          ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "  ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "loee",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "                        ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                         ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "v",
+        "color": "rose"
+      },
+      {
+        "text": "veove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "  v            ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iol",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "oveeyouui",
+        "color": "blush"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "                  ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "      ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "                 ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "  ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "ve",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "love you  ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": "      ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "loveloeeyouuiilov",
+        "color": "blush"
+      },
+      {
+        "text": "  ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "                   ",
+        "color": "rose"
+      },
+      {
+        "text": "et",
+        "color": "lavender"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "      ",
+        "color": "rose"
+      },
+      {
+        "text": "te",
+        "color": "lavender"
+      },
+      {
+        "text": "                 ",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "    you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "love",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "ve",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "you i lo",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lovelyouyiuuiilove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "                           ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                           ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "blush"
+      },
+      {
+        "text": "     u",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "i love",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "youyou",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i love ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "      ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iilovlove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "                            ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "     ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "      ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "                            love you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "lo",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "love you",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iiloveeyeyyou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "                             ",
+        "color": "rose"
+      },
+      {
+        "text": "em",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "me",
+        "color": "lavender"
+      },
+      {
+        "text": "                            e",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "you i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "love",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "ee you i         ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "love",
+        "color": "gold"
+      },
+      {
+        "text": "uuuii",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lov",
+        "color": "blush"
+      },
+      {
+        "text": "                             ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "lavender"
+      },
+      {
+        "text": "                             ou i lov",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "gold"
+      },
+      {
+        "text": "uouu i lo ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "oveeyouuiililoove",
+        "color": "blush"
+      },
+      {
+        "text": "                               ",
+        "color": "rose"
+      },
+      {
+        "text": "a",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "a",
+        "color": "lavender"
+      },
+      {
+        "text": "                               love",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "iillov   ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "          ",
+        "color": "rose"
+      },
+      {
+        "text": "youuiiloveveeyy",
+        "color": "blush"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "'",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "'",
+        "color": "lavender"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "you",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "i",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "lovovee     ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "dim"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "iloveeeyyou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "t",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "t",
+        "color": "lavender"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "love",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": "eeyou      ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "          ",
+        "color": "rose"
+      },
+      {
+        "text": "loveeyouu",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "blush"
+      },
+      {
+        "text": "                                     ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                      ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "e",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "u i l               ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "youuii",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "                                  ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "                                 ",
+        "color": "rose"
+      },
+      {
+        "text": "ove",
+        "color": "blush"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "u",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": "i love     ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "loove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "                                 ",
+        "color": "rose"
+      },
+      {
+        "text": "j",
+        "color": "lavender"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "j",
+        "color": "lavender"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "love you    ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lovee",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "blush"
+      },
+      {
+        "text": "                                    ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                     ",
+        "color": "rose"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "e",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "lavender"
+      },
+      {
+        "text": "you i     ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yo",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "lavender"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "lavender"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "o",
+        "color": "lavender"
+      },
+      {
+        "text": "ou i lov    ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "you",
+        "color": "blush"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "ove",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "blush"
+      },
+      {
+        "text": "                                 ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "lavender"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "lavender"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "lavender"
+      },
+      {
+        "text": "ve",
+        "color": "blush"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "yo",
+        "color": "blush"
+      },
+      {
+        "text": "ve",
+        "color": "lavender"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "lo",
+        "color": "lavender"
+      },
+      {
+        "text": "love                 ",
+        "color": "rose"
+      },
+      {
+        "text": "u",
+        "color": "blush"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": "                                  ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "lavender"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "y",
+        "color": "lavender"
+      },
+      {
+        "text": "                                 ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "lavender"
+      },
+      {
+        "text": "ou",
+        "color": "blush"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": " yo       ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": "          ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": "                                      ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                     ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "lavender"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "oo",
+        "color": "dim"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "         ",
+        "color": "rose"
+      },
+      {
+        "text": "ee",
+        "color": "dim"
+      },
+      {
+        "text": "ove",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "                                          ",
+        "color": "rose"
+      },
+      {
+        "text": "llve",
+        "color": "dim"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "vo",
+        "color": "dim"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "ove",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "lavender"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "lavender"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "lavender"
+      },
+      {
+        "text": "                                           ",
+        "color": "rose"
+      },
+      {
+        "text": "ove",
+        "color": "dim"
+      },
+      {
+        "text": "ve",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "lavender"
+      },
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "oo",
+        "color": "dim"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "ove",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": "                                ",
+        "color": "rose"
+      },
+      {
+        "text": "oo",
+        "color": "lavender"
+      },
+      {
+        "text": "   ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "vo",
+        "color": "lavender"
+      },
+      {
+        "text": "                                           ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "lavender"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": "      ",
+        "color": "rose"
+      },
+      {
+        "text": "ev",
+        "color": "dim"
+      },
+      {
+        "text": "  ",
+        "color": "rose"
+      },
+      {
+        "text": "e",
+        "color": "dim"
+      },
+      {
+        "text": "                                            ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "lavender"
+      },
+      {
+        "text": "                                          ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lo",
+        "color": "lavender"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": "  ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lov",
+        "color": "lavender"
+      },
+      {
+        "text": "                                                 ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                               ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lov",
+        "color": "lavender"
+      },
+      {
+        "text": "  ",
+        "color": "rose"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "ve",
+        "color": "lavender"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": "o",
+        "color": "dim"
+      },
+      {
+        "text": "lov",
+        "color": "lavender"
+      },
+      {
+        "text": "                                          ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "lavender"
+      },
+      {
+        "text": "                                         ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "lov",
+        "color": "lavender"
+      },
+      {
+        "text": "                                        ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "lavender"
+      },
+      {
+        "text": "    ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "     ",
+        "color": "rose"
+      },
+      {
+        "text": "i",
+        "color": "lavender"
+      },
+      {
+        "text": "                                                ",
+        "color": "rose"
+      },
+      {
+        "text": "ll",
+        "color": "dim"
+      },
+      {
+        "text": "       ",
+        "color": "rose"
+      },
+      {
+        "text": "v",
+        "color": "dim"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "lavender"
+      },
+      {
+        "text": "                                             ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                       ",
+        "color": "rose"
+      },
+      {
+        "text": "vv",
+        "color": "dim"
+      },
+      {
+        "text": "        ",
+        "color": "rose"
+      },
+      {
+        "text": "l",
+        "color": "dim"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "love",
+        "color": "lavender"
+      },
+      {
+        "text": "                                             ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                        ",
+        "color": "rose"
+      },
+      {
+        "text": "ee",
+        "color": "dim"
+      },
+      {
+        "text": "  ",
+        "color": "rose"
+      },
+      {
+        "text": "ool",
+        "color": "dim"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "vo",
+        "color": "dim"
+      },
+      {
+        "text": "                                                      ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                         ",
+        "color": "rose"
+      },
+      {
+        "text": "el",
+        "color": "dim"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "vo",
+        "color": "dim"
+      },
+      {
+        "text": " ",
+        "color": "rose"
+      },
+      {
+        "text": "ee",
+        "color": "dim"
+      },
+      {
+        "text": "                                                       ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                          ",
+        "color": "rose"
+      },
+      {
+        "text": "ooev",
+        "color": "dim"
+      },
+      {
+        "text": "                                                          ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                           ",
+        "color": "rose"
+      },
+      {
+        "text": "veo",
+        "color": "dim"
+      },
+      {
+        "text": "                                                          ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                                                                                        ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                                                                                        ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                                                                                        ",
+        "color": "rose"
+      }
+    ],
+    [
+      {
+        "text": "                                                                                                                        ",
+        "color": "rose"
+      }
+    ]
+  ]
+}
